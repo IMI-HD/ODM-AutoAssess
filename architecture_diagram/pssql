@@ -1,0 +1,81 @@
+Here’s a **detailed architecture diagram** for your **Flask + Gunicorn + Celery + Redis + Selenium** setup.  
+
+---
+
+### **🖼️ Architecture Diagram**
+```
++----------------------+   User Requests Test   +----------------------+
+|       User          |  ------------------->  |      Flask API       |
+| (Sends Test Request)|                        |  (Gunicorn Workers)  |
++----------------------+                        +----------------------+
+                                                       |
+                                                       | Task Sent to Queue
+                                                       v
+                                              +------------------+
+                                              |      Redis       |
+                                              |  (Task Queue)    |
+                                              +------------------+
+                                                       |
+                                                       | Celery Workers Pick Tasks
+                                                       v
+                                              +------------------+
+                                              |     Celery       |
+                                              | (Test Executors) |
+                                              +------------------+
+                                                       |
+                                                       | Runs Selenium Tests
+                                                       v
+                                              +----------------------+
+                                              |    Selenium Grid /   |
+                                              |    Docker Browsers   |
+                                              +----------------------+
+                                                       |
+                                                       | Test Results
+                                                       v
+                                              +------------------+
+                                              |      Redis       |
+                                              |  (Status Store)  |
+                                              +------------------+
+                                                       |
+                                                       | User Checks Test Status
+                                                       v
++----------------------+   User Gets Status   +----------------------+
+|       User          |  <------------------  |      Flask API       |
+| (Receives Status)   |                       |  (Gunicorn Workers)  |
++----------------------+                      +----------------------+
+```
+
+---
+
+### **📝 Explanation**
+1. **User sends a test request** (`/run_selenium_tests`).  
+   - Flask receives the request.
+   - Gunicorn allows multiple Flask processes to handle requests efficiently.  
+
+2. **Flask pushes the request to Redis (Task Queue).**  
+   - Flask does not run tests itself to avoid blocking.  
+   - Redis stores the task until a worker picks it up.  
+
+3. **Celery Workers pick up tasks from Redis.**  
+   - Each Celery worker is an independent process that runs tests.  
+   - More workers = More parallel tests.  
+
+4. **Celery runs Selenium tests in the background.**  
+   - Selenium WebDriver opens a browser (or a headless browser in Docker).  
+   - Tests execute while Flask remains free to handle other requests.  
+
+5. **Selenium test results are stored back in Redis.**  
+   - Redis acts as a fast storage for task statuses.  
+
+6. **User checks test status (`/test_status/<task_id>`).**  
+   - Flask retrieves the status from Redis and sends it back to the user.  
+
+---
+
+### **💡 Why This Works Well**
+✅ **Scalable** → Add more Celery workers for high demand.  
+✅ **Non-Blocking** → Users don’t have to wait for tests to finish.  
+✅ **Efficient** → Redis handles fast message passing between services.  
+✅ **Parallel Execution** → Multiple tests run simultaneously without blocking each other.  
+
+---

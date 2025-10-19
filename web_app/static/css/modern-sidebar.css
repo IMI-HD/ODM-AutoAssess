@@ -1,0 +1,1830 @@
+/* Left-Docked Sidebar Styles */
+.modern-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  background: var(--gradient-background);
+  border-right: 1px solid var(--border-color);
+  border-radius: 0;
+  z-index: 1000;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 2px 0 15px rgba(var(--primary-rgb), 0.1);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Dark theme sidebar */
+[data-theme="dark"] .modern-sidebar {
+  background: var(--gradient-background);
+  border-right: 1px solid var(--border-color);
+  box-shadow: 2px 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.modern-sidebar.full {
+  width: 280px;
+}
+
+.modern-sidebar.mini {
+  width: 70px;
+}
+
+.modern-sidebar.hidden {
+  transform: translateX(-100%);
+  opacity: 0;
+}
+
+/* Compact Floating Toolbar Header */
+.iconic-sidebar-header {
+  position: relative;
+  border-bottom: 1px solid rgba(var(--border-color), 0.3);
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.05) 0%, rgba(var(--accent-rgb), 0.05) 100%);
+  border-radius: 16px 16px 0 0;
+  margin: 6px 6px 0 6px;
+  padding: 8px 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Dark theme floating header */
+[data-theme="dark"] .iconic-sidebar-header {
+  border-bottom: 1px solid rgba(var(--primary-rgb), 0.3);
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.1) 0%, rgba(var(--accent-rgb), 0.1) 100%);
+  backdrop-filter: blur(10px);
+}
+
+/* Compact Logo Container */
+.iconic-logo-container {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.logo-background-circle {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(var(--primary-rgb), 0.3);
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+.logo-primary-icon {
+  position: absolute;
+  color: #ffffff !important;
+  z-index: 2;
+  font-size: 20px !important;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.logo-accent-icon {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  color: var(--accent-color) !important;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  padding: 2px;
+  z-index: 3;
+}
+
+/* Iconic Typography */
+.logo-text-container {
+  transition: all 0.3s ease;
+}
+
+.iconic-logo-title {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.1;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.5px;
+}
+
+.logo-odm {
+  color: var(--primary-color);
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+}
+
+.logo-separator {
+  color: var(--accent-color);
+  margin: 0 4px;
+  font-weight: 300;
+  animation: separator-pulse 2s ease-in-out infinite;
+  text-shadow: 0 0 8px rgba(var(--accent-rgb), 0.3);
+}
+
+.logo-autoassess {
+  color: var(--text-primary);
+  background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+}
+
+/* Dark theme logo text */
+[data-theme="dark"] .logo-autoassess {
+  color: #ffffff;
+}
+
+.iconic-logo-subtitle {
+  font-size: 10px;
+  color: var(--primary-color);
+  font-weight: 600;
+  line-height: 1;
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle-icon {
+  color: var(--success-color) !important;
+  opacity: 1 !important;
+  display: inline-flex !important;
+  visibility: visible !important;
+  font-size: 12px !important;
+  width: 12px !important;
+  height: 12px !important;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+}
+
+/* Logo positioning adjustments for mini mode */
+.iconic-app-logo {
+  justify-content: flex-start;
+  transition: all 0.3s ease;
+}
+
+/* When in mini mode, center the icon */
+.v-navigation-drawer--mini-variant .iconic-app-logo {
+  justify-content: center;
+}
+
+.v-navigation-drawer--mini-variant .iconic-logo-container {
+  margin-right: 0 !important;
+}
+
+/* Hide title text in mini mode */
+.v-navigation-drawer--mini-variant .logo-text-container {
+  display: none;
+}
+
+/* Ensure subtitle icon is always visible when text is visible */
+.logo-text-container .subtitle-icon {
+  color: var(--success-color) !important;
+  opacity: 1 !important;
+  display: inline-flex !important;
+  visibility: visible !important;
+}
+
+/* Additional shield icon visibility fixes */
+.iconic-logo-subtitle .v-icon.subtitle-icon {
+  color: var(--success-color) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 12px !important;
+  max-width: 12px !important;
+  min-height: 12px !important;
+  max-height: 12px !important;
+}
+
+/* Force visibility for MDI icons */
+.iconic-logo-subtitle .mdi-shield-check::before {
+  content: "\F0565" !important;
+  font-family: "Material Design Icons" !important;
+  color: var(--success-color) !important;
+  font-size: 12px !important;
+}
+
+/* Show title text on hover over mini sidebar */
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .logo-text-container {
+  display: block;
+}
+
+/* When hovering over mini sidebar, restore normal positioning */
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .iconic-app-logo {
+  justify-content: flex-start;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .iconic-logo-container {
+  margin-right: 12px !important;
+}
+
+/* Sidebar Toggle Button */
+.sidebar-toggle-btn {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+  transform: scale(1.1);
+}
+
+/* Hide toggle button in mini mode */
+.v-navigation-drawer--mini-variant .sidebar-toggle-btn {
+  display: none;
+}
+
+/* Show toggle button on hover over mini sidebar */
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .sidebar-toggle-btn {
+  display: inline-flex;
+}
+
+/* Animations */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 2px 8px rgba(var(--primary-rgb), 0.3);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 4px 16px rgba(var(--primary-rgb), 0.4);
+    transform: scale(1.02);
+  }
+}
+
+@keyframes separator-pulse {
+  0%, 100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+/* Hover Effects */
+.iconic-app-logo:hover .logo-background-circle {
+  animation-duration: 1s;
+  box-shadow: 0 4px 20px rgba(var(--primary-rgb), 0.5);
+}
+
+.iconic-app-logo:hover .iconic-logo-title {
+  transform: translateX(2px);
+}
+
+.mini-logo-container:hover .mini-logo-background {
+  transform: scale(1.1);
+  box-shadow: 0 4px 16px rgba(var(--primary-rgb), 0.5);
+}
+
+/* Floating Navigation Styles */
+.sidebar-navigation {
+  padding: 8px 12px 16px 12px;
+}
+
+.nav-item {
+  margin: 6px 8px;
+  border-radius: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  backdrop-filter: blur(5px);
+  padding: 8px 12px;
+}
+
+.nav-item:hover {
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.1) 0%, rgba(var(--accent-rgb), 0.05) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(var(--primary-rgb), 0.2);
+  margin: 6px 8px;
+}
+
+/* Mini mode navigation adjustments */
+.v-navigation-drawer--mini-variant .nav-item {
+  margin: 6px 6px;
+  justify-content: center !important;
+  border-radius: 12px;
+  padding: 8px !important;
+  min-height: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.v-navigation-drawer--mini-variant .nav-item .v-list-item__icon {
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Hide nav content in mini mode */
+.v-navigation-drawer--mini-variant .nav-content {
+  display: none;
+}
+
+/* Show nav content on hover over mini sidebar */
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .nav-content {
+  display: block;
+}
+
+/* Navigation icon spacing */
+.nav-item .v-list-item__icon {
+  margin-right: 16px !important;
+  transition: margin 0.3s ease;
+}
+
+/* No margin in mini mode (icon only) */
+.v-navigation-drawer--mini-variant .nav-item .v-list-item__icon {
+  margin-right: 0 !important;
+}
+
+/* Restore normal layout on hover */
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .nav-item {
+  justify-content: flex-start;
+  margin: 6px 8px;
+  padding: 8px 12px;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .nav-item .v-list-item__icon {
+  margin-right: 16px !important;
+}
+
+.nav-item-active {
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.15) 0%, rgba(var(--accent-rgb), 0.1) 100%);
+  color: var(--primary-color) !important;
+  box-shadow: 0 4px 20px rgba(var(--primary-rgb), 0.3);
+  transform: translateY(-1px);
+  margin: 6px 8px;
+  border: 1px solid rgba(var(--primary-rgb), 0.2);
+}
+
+.nav-item-active::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 70%;
+  background: var(--gradient-secondary);
+  border-radius: 2px;
+  box-shadow: 0 2px 12px rgba(var(--primary-rgb), 0.4);
+}
+
+.nav-item-active .nav-title {
+  color: var(--primary-color) !important;
+  font-weight: 600;
+}
+
+.nav-item-active .v-icon {
+  color: var(--primary-color) !important;
+}
+
+/* Active tab label */
+.nav-item-active .nav-title::after {
+  content: ' (Active)';
+  font-size: 10px;
+  color: #1976d2;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.nav-title {
+  color: #616161;
+  transition: color 0.2s ease;
+}
+
+/* Dark theme navigation */
+[data-theme="dark"] .nav-item:hover {
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.1) 0%, rgba(var(--accent-rgb), 0.05) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(var(--primary-rgb), 0.2);
+  margin: 6px 8px;
+}
+
+[data-theme="dark"] .nav-item-active {
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.15) 0%, rgba(var(--accent-rgb), 0.1) 100%);
+  color: var(--primary-color) !important;
+  transform: translateY(-1px);
+  margin: 6px 8px;
+  border: 1px solid rgba(var(--primary-rgb), 0.2);
+  box-shadow: 0 4px 20px rgba(var(--primary-rgb), 0.3);
+}
+
+[data-theme="dark"] .nav-item-active::before {
+  background: var(--gradient-secondary);
+}
+
+[data-theme="dark"] .nav-item-active .nav-title {
+  color: var(--primary-color) !important;
+}
+
+[data-theme="dark"] .nav-item-active .v-icon {
+  color: var(--primary-color) !important;
+}
+
+[data-theme="dark"] .nav-item-active .nav-title::after {
+  color: var(--primary-color);
+}
+
+[data-theme="dark"] .nav-title {
+  color: #cccccc;
+}
+
+/* =============== ENHANCED DARK MODE SIDEBAR FIXES =============== */
+/* Logo title text in dark mode - Start Page Style */
+[data-theme="dark"] .logo-odm {
+  color: var(--primary-color) !important;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+[data-theme="dark"] .logo-autoassess {
+  color: var(--text-primary) !important;
+  background: linear-gradient(135deg, var(--secondary-color), var(--accent-color)) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+[data-theme="dark"] .logo-separator {
+  color: var(--accent-color) !important;
+  text-shadow: 0 0 10px rgba(var(--accent-rgb), 0.5);
+}
+
+/* Subtitle in dark mode */
+[data-theme="dark"] .iconic-logo-subtitle {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .subtitle-icon {
+  color: var(--success-color) !important;
+  opacity: 1 !important;
+  display: inline-flex !important;
+  visibility: visible !important;
+  font-size: 12px !important;
+  width: 12px !important;
+  height: 12px !important;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.5));
+}
+
+/* Navigation icons in dark mode */
+[data-theme="dark"] .nav-item .v-icon {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .nav-item:hover .v-icon {
+  color: var(--primary-color) !important;
+}
+
+/* Navigation titles in dark mode */
+[data-theme="dark"] .nav-title {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .nav-item:hover .nav-title {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .nav-subtitle {
+  color: var(--text-secondary) !important;
+  opacity: 0.8;
+}
+
+[data-theme="dark"] .nav-item:hover .nav-subtitle {
+  color: var(--text-secondary) !important;
+  opacity: 1;
+}
+
+/* Dark theme integrated arrow toggle */
+[data-theme="dark"] .sidebar-arrow-toggle {
+  background: var(--gradient-background);
+  border-color: var(--border-color);
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .sidebar-arrow-toggle:hover {
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.15) 0%, rgba(var(--accent-rgb), 0.1) 100%);
+  box-shadow: 3px 0 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Dark theme arrow icon */
+[data-theme="dark"] .sidebar-arrow-toggle .v-icon {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .sidebar-arrow-toggle:hover .v-icon {
+  color: var(--primary-color) !important;
+}
+
+/* =============== START SCREEN SIDEBAR VISIBILITY =============== */
+/* Ensure sidebar is completely hidden on start screen */
+.start-screen .modern-sidebar {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  transform: translateX(-100%) !important;
+  pointer-events: none !important;
+}
+
+/* =============== SIDEBAR ARROW TOGGLE VISIBILITY =============== */
+/* Hide sidebar arrow toggle on all pages by default */
+.sidebar-arrow-toggle {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Show sidebar arrow toggle ONLY on start screen */
+.start-screen .sidebar-arrow-toggle {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+/* Content should use full width on start screen */
+.start-screen .v-main {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+/* Remove any sidebar-related spacing on start screen */
+.start-screen .v-main > .v-main__wrap {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+/* Floating Toolbar Footer */
+.sidebar-footer {
+  padding: 12px;
+  border-top: 1px solid rgba(var(--border-color), 0.3);
+  margin: auto 8px 8px 8px;
+  border-radius: 0 0 16px 16px;
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.03) 0%, rgba(var(--accent-rgb), 0.03) 100%);
+}
+
+[data-theme="dark"] .sidebar-footer {
+  border-top: 1px solid rgba(var(--primary-rgb), 0.3);
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.08) 0%, rgba(var(--accent-rgb), 0.08) 100%);
+}
+
+/* Footer Button Containers */
+.footer-btn-container {
+  padding: 4px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Mini Footer Buttons */
+.mini-footer-btn {
+  min-width: 40px !important;
+  width: 40px !important;
+  height: 40px !important;
+  margin: 2px auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Expanded Footer Buttons */
+.expanded-footer-btn {
+  text-align: left !important;
+  justify-content: flex-start !important;
+}
+
+/* User Profile Button Styling */
+.user-profile-btn {
+  background: rgba(76, 175, 80, 0.1) !important;
+  border: 1px solid rgba(76, 175, 80, 0.2) !important;
+  transition: all 0.2s ease !important;
+}
+
+.user-profile-btn:hover {
+  background: rgba(76, 175, 80, 0.2) !important;
+  border-color: rgba(76, 175, 80, 0.4) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.3) !important;
+}
+
+.user-profile-btn .v-icon {
+  color: #4CAF50 !important;
+}
+
+/* Dark theme user profile button */
+[data-theme="dark"] .user-profile-btn {
+  background: rgba(76, 175, 80, 0.15) !important;
+  border-color: rgba(76, 175, 80, 0.3) !important;
+}
+
+[data-theme="dark"] .user-profile-btn:hover {
+  background: rgba(76, 175, 80, 0.25) !important;
+  border-color: rgba(76, 175, 80, 0.5) !important;
+}
+
+/* User Logout Button Styling */
+.user-logout-btn {
+  background: rgba(244, 67, 54, 0.1) !important;
+  border: 1px solid rgba(244, 67, 54, 0.2) !important;
+  transition: all 0.2s ease !important;
+}
+
+.user-logout-btn:hover {
+  background: rgba(244, 67, 54, 0.2) !important;
+  border-color: rgba(244, 67, 54, 0.4) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 8px rgba(244, 67, 54, 0.3) !important;
+}
+
+.user-logout-btn .v-icon {
+  color: #F44336 !important;
+}
+
+/* Dark theme user logout button */
+[data-theme="dark"] .user-logout-btn {
+  background: rgba(244, 67, 54, 0.15) !important;
+  border-color: rgba(244, 67, 54, 0.3) !important;
+}
+
+[data-theme="dark"] .user-logout-btn:hover {
+  background: rgba(244, 67, 54, 0.25) !important;
+  border-color: rgba(244, 67, 54, 0.5) !important;
+}
+
+/* Guest Login Button Styling */
+.guest-login-btn {
+  background: rgba(33, 150, 243, 0.1) !important;
+  border: 1px solid rgba(33, 150, 243, 0.2) !important;
+  transition: all 0.2s ease !important;
+}
+
+.guest-login-btn:hover {
+  background: rgba(33, 150, 243, 0.2) !important;
+  border-color: rgba(33, 150, 243, 0.4) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 8px rgba(33, 150, 243, 0.3) !important;
+}
+
+.guest-login-btn .v-icon {
+  color: #2196F3 !important;
+}
+
+/* Dark theme guest login button */
+[data-theme="dark"] .guest-login-btn {
+  background: rgba(33, 150, 243, 0.15) !important;
+  border-color: rgba(33, 150, 243, 0.3) !important;
+}
+
+[data-theme="dark"] .guest-login-btn:hover {
+  background: rgba(33, 150, 243, 0.25) !important;
+  border-color: rgba(33, 150, 243, 0.5) !important;
+}
+
+/* User Section Alignment Fix */
+.user-section,
+.guest-section {
+  padding: 4px 0;
+}
+
+.user-item,
+.guest-item {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 8px 8px 8px 12px !important;
+  margin: 6px 6px 0 6px !important;
+  border-radius: 12px !important;
+  background: rgba(var(--primary-rgb), 0.05) !important;
+  border: 1px solid rgba(var(--primary-rgb), 0.1) !important;
+  transition: all 0.2s ease !important;
+  width: auto !important;
+  overflow: visible !important;
+}
+
+.user-item:hover,
+.guest-item:hover {
+  background: rgba(var(--primary-rgb), 0.08) !important;
+  border-color: rgba(var(--primary-rgb), 0.2) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* User content area */
+.user-content,
+.guest-content {
+  flex: none !important;
+  margin-left: 2px !important;
+  margin-right: 4px !important;
+  overflow: visible !important;
+  width: auto !important;
+  max-width: none !important;
+}
+
+/* Override Vuetify list item title restrictions */
+.user-content .v-list-item__title,
+.guest-content .v-list-item__title {
+  white-space: nowrap !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  width: auto !important;
+  max-width: none !important;
+  flex: 1 !important;
+}
+
+.user-name,
+.guest-name {
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  color: var(--text-primary) !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  width: auto !important;
+  flex: none !important;
+}
+
+/* Profile and logout buttons container */
+.user-item .v-btn,
+.guest-item .v-btn {
+  margin-left: 4px !important;
+  margin-right: 0 !important;
+  min-width: 32px !important;
+  width: 32px !important;
+  height: 32px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+}
+
+/* Ensure icons are perfectly centered */
+.user-profile-btn .v-icon,
+.user-logout-btn .v-icon,
+.guest-login-btn .v-icon {
+  margin: 0 !important;
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Dark theme user/guest sections */
+[data-theme="dark"] .user-item,
+[data-theme="dark"] .guest-item {
+  background: rgba(var(--primary-rgb), 0.08) !important;
+  border-color: rgba(var(--primary-rgb), 0.15) !important;
+}
+
+[data-theme="dark"] .user-item:hover,
+[data-theme="dark"] .guest-item:hover {
+  background: rgba(var(--primary-rgb), 0.12) !important;
+  border-color: rgba(var(--primary-rgb), 0.25) !important;
+}
+
+/* App Actions Section Styling */
+.app-actions-section {
+  margin-bottom: 16px;
+  padding: 8px 0;
+}
+
+.app-action-item {
+  border-radius: 12px !important;
+  margin: 6px 12px !important;
+  padding: 8px 12px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.app-action-item:hover {
+  background: rgba(var(--primary-rgb), 0.05) !important;
+}
+
+[data-theme="dark"] .app-action-item:hover {
+  background: rgba(var(--primary-rgb), 0.1) !important;
+}
+
+.app-action-content {
+  margin-right: 12px !important;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-action-name {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 1.4;
+}
+
+/* App Action Button Styling */
+.app-action-btn {
+  background: rgba(33, 150, 243, 0.1) !important;
+  border: 1px solid rgba(33, 150, 243, 0.2) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  min-width: 44px !important;
+  height: 44px !important;
+  border-radius: 8px !important;
+}
+
+.app-action-btn:hover {
+  background: rgba(33, 150, 243, 0.2) !important;
+  border-color: rgba(33, 150, 243, 0.4) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 8px rgba(33, 150, 243, 0.3) !important;
+}
+
+.app-action-btn .v-icon {
+  color: #2196F3 !important;
+}
+
+/* Dark theme app action button */
+[data-theme="dark"] .app-action-btn {
+  background: rgba(33, 150, 243, 0.15) !important;
+  border-color: rgba(33, 150, 243, 0.3) !important;
+}
+
+[data-theme="dark"] .app-action-btn:hover {
+  background: rgba(33, 150, 243, 0.25) !important;
+  border-color: rgba(33, 150, 243, 0.5) !important;
+}
+
+/* Theme Toggle Button Styling */
+.theme-toggle-btn {
+  background: rgba(255, 193, 7, 0.1) !important;
+  border: 1px solid rgba(255, 193, 7, 0.2) !important;
+  transition: all 0.2s ease !important;
+}
+
+.theme-toggle-btn:hover {
+  background: rgba(255, 193, 7, 0.2) !important;
+  border-color: rgba(255, 193, 7, 0.4) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 8px rgba(255, 193, 7, 0.3) !important;
+}
+
+.theme-toggle-btn .v-icon {
+  color: #FFC107 !important;
+}
+
+/* Dark theme toggle button - orange variant */
+[data-theme="dark"] .theme-toggle-btn {
+  background: rgba(255, 152, 0, 0.15) !important;
+  border-color: rgba(255, 152, 0, 0.3) !important;
+}
+
+[data-theme="dark"] .theme-toggle-btn:hover {
+  background: rgba(255, 152, 0, 0.25) !important;
+  border-color: rgba(255, 152, 0, 0.5) !important;
+}
+
+[data-theme="dark"] .theme-toggle-btn .v-icon {
+  color: #FF9800 !important;
+}
+
+/* Project Management Section Styling */
+.projects-section {
+  margin: 12px 12px 20px 12px;
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.03) 0%, rgba(var(--accent-rgb), 0.03) 100%);
+  border-radius: 16px;
+  border: 1px solid rgba(var(--border-color), 0.2);
+  max-height: 450px;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .projects-section {
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.08) 0%, rgba(var(--accent-rgb), 0.08) 100%);
+  border-color: rgba(var(--primary-rgb), 0.3);
+}
+
+.projects-header {
+  border-bottom: 1px solid rgba(var(--border-color), 0.2);
+  background: rgba(var(--primary-rgb), 0.05);
+  border-radius: 16px 16px 0 0;
+  flex-shrink: 0;
+  padding: 12px 16px;
+}
+
+[data-theme="dark"] .projects-header {
+  border-bottom-color: rgba(var(--primary-rgb), 0.3);
+  background: rgba(var(--primary-rgb), 0.1);
+}
+
+.projects-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+[data-theme="dark"] .projects-title {
+  color: var(--primary-light-color);
+}
+
+.projects-add-btn {
+  background: rgba(var(--primary-rgb), 0.1) !important;
+  border: 1px solid rgba(var(--primary-rgb), 0.2) !important;
+}
+
+.projects-add-btn:hover {
+  background: rgba(var(--primary-rgb), 0.2) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 6px rgba(var(--primary-rgb), 0.3) !important;
+}
+
+.projects-search-btn {
+  background: rgba(var(--accent-rgb), 0.1) !important;
+  border: 1px solid rgba(var(--accent-rgb), 0.2) !important;
+}
+
+.projects-search-btn:hover {
+  background: rgba(var(--accent-rgb), 0.2) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 6px rgba(var(--accent-rgb), 0.3) !important;
+}
+
+
+
+.projects-list-container {
+  flex-grow: 1;
+  overflow-y: auto;
+  min-height: 0;
+  max-height: 600px;
+  padding: 8px 0;
+}
+
+.projects-list {
+  background: transparent !important;
+}
+
+.projects-more-indicator {
+  text-align: center;
+  border-top: 1px solid rgba(var(--border-color), 0.1);
+  background: rgba(var(--primary-rgb), 0.02);
+  margin-top: auto;
+  border-radius: 0 0 16px 16px;
+  padding: 12px 16px;
+  font-size: 12px;
+  color: rgba(var(--text-color), 0.7);
+}
+
+[data-theme="dark"] .projects-more-indicator {
+  border-top-color: rgba(var(--primary-rgb), 0.2);
+  background: rgba(var(--primary-rgb), 0.05);
+}
+
+/* Project List Item Styling */
+.projects-list .v-list-item {
+  padding: 12px 16px !important;
+  margin: 4px 8px !important;
+  border-radius: 12px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  min-height: 56px !important;
+  height: auto !important;
+  background: rgba(255, 255, 255, 0.5) !important;
+  border: 1px solid rgba(var(--border-color), 0.1);
+}
+
+.projects-list .v-list-item:hover {
+  background: rgba(var(--primary-rgb), 0.08) !important;
+  transform: translateX(2px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.projects-list .v-list-item--active {
+  background: rgba(var(--primary-rgb), 0.12) !important;
+  border-left: 3px solid var(--primary);
+}
+
+.projects-list .v-list-item__content {
+  overflow: hidden !important;
+}
+
+.projects-list .v-list-item__title {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1.3 !important;
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  overflow: hidden !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  margin-bottom: 2px !important;
+}
+
+.projects-list .v-list-item__subtitle {
+  font-size: 11px !important;
+  opacity: 0.7 !important;
+  line-height: 1.2 !important;
+}
+
+.projects-list .v-list-item__icon {
+  margin-right: 8px !important;
+  align-self: flex-start !important;
+  margin-top: 2px !important;
+}
+
+/* Project list item avatar centering */
+.projects-list .v-list-item__avatar {
+  margin-right: 8px !important;
+  align-self: center !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.projects-list .v-list-item__avatar .v-avatar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.projects-list .v-list-item__avatar .v-avatar .v-icon {
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.projects-list .v-list-item__action {
+  margin-left: auto !important;
+  align-self: flex-start !important;
+}
+
+[data-theme="dark"] .projects-list .v-list-item {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: rgba(var(--primary-rgb), 0.2);
+}
+
+[data-theme="dark"] .projects-list .v-list-item:hover {
+  background: rgba(var(--primary-rgb), 0.12) !important;
+}
+
+/* Project Item Action Buttons */
+.projects-list .project-delete-btn {
+  opacity: 0.4 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.projects-list .v-list-item:hover .project-delete-btn {
+  opacity: 1 !important;
+}
+
+.projects-list .project-delete-btn:hover {
+  background: rgba(244, 67, 54, 0.1) !important;
+  transform: scale(1.1) !important;
+}
+
+.project-item {
+  border-radius: 8px !important;
+  margin: 2px 4px !important;
+  transition: all 0.2s ease !important;
+  cursor: pointer !important;
+}
+
+.project-item:hover {
+  background: rgba(var(--primary-rgb), 0.08) !important;
+  transform: translateX(2px) !important;
+}
+
+[data-theme="dark"] .project-item:hover {
+  background: rgba(var(--primary-rgb), 0.15) !important;
+}
+
+.project-name {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: var(--text-primary) !important;
+  line-height: 1.2 !important;
+}
+
+.project-info {
+  font-size: 12px !important;
+  color: var(--text-secondary) !important;
+  opacity: 0.7;
+  line-height: 1.1 !important;
+}
+
+.project-delete-btn {
+  background: rgba(244, 67, 54, 0.1) !important;
+  border: 1px solid rgba(244, 67, 54, 0.2) !important;
+  opacity: 0.7;
+  transition: all 0.2s ease !important;
+}
+
+.project-delete-btn:hover {
+  background: rgba(244, 67, 54, 0.2) !important;
+  border-color: rgba(244, 67, 54, 0.4) !important;
+  opacity: 1;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 6px rgba(244, 67, 54, 0.3) !important;
+}
+
+.project-delete-btn .v-icon {
+  color: #F44336 !important;
+}
+
+/* Dark theme project buttons */
+[data-theme="dark"] .projects-add-btn {
+  background: rgba(var(--primary-rgb), 0.15) !important;
+  border-color: rgba(var(--primary-rgb), 0.3) !important;
+}
+
+[data-theme="dark"] .projects-search-btn {
+  background: rgba(var(--accent-rgb), 0.15) !important;
+  border-color: rgba(var(--accent-rgb), 0.3) !important;
+}
+
+[data-theme="dark"] .project-delete-btn {
+  background: rgba(244, 67, 54, 0.15) !important;
+  border-color: rgba(244, 67, 54, 0.3) !important;
+}
+
+/* Dark theme mini project header */
+[data-theme="dark"] .v-navigation-drawer--mini-variant .projects-header {
+  background: rgba(var(--primary-rgb), 0.15) !important;
+  border-color: rgba(var(--primary-rgb), 0.3);
+}
+
+[data-theme="dark"] .v-navigation-drawer--mini-variant .projects-header:hover {
+  background: rgba(var(--primary-rgb), 0.25) !important;
+  border-color: rgba(var(--primary-rgb), 0.5);
+}
+
+/* Scrollbar styling for project list */
+.projects-list-container::-webkit-scrollbar {
+  width: 4px;
+}
+
+.projects-list-container::-webkit-scrollbar-track {
+  background: rgba(var(--border-color), 0.1);
+  border-radius: 2px;
+}
+
+.projects-list-container::-webkit-scrollbar-thumb {
+  background: rgba(var(--primary-rgb), 0.3);
+  border-radius: 2px;
+}
+
+.projects-list-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(var(--primary-rgb), 0.5);
+}
+
+/* Mini Mode Project Management Adjustments */
+.v-navigation-drawer--mini-variant .projects-section {
+  margin: 6px 6px;
+  max-height: 50px;
+  overflow: hidden;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.v-navigation-drawer--mini-variant .projects-header {
+  padding: 8px !important;
+  justify-content: center;
+  background: rgba(var(--primary-rgb), 0.1) !important;
+  border-radius: 12px;
+  border: 1px solid rgba(var(--primary-rgb), 0.2);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  transition: all 0.2s ease;
+}
+
+.v-navigation-drawer--mini-variant .projects-header:hover {
+  background: rgba(var(--primary-rgb), 0.2) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(var(--primary-rgb), 0.2);
+}
+
+.v-navigation-drawer--mini-variant .projects-header .v-icon {
+  color: var(--primary-color) !important;
+}
+
+.v-navigation-drawer--mini-variant .projects-title {
+  display: none;
+}
+
+.v-navigation-drawer--mini-variant .projects-add-btn {
+  display: none;
+}
+
+.v-navigation-drawer--mini-variant .projects-search-btn {
+  display: none;
+}
+
+.v-navigation-drawer--mini-variant .header-actions {
+  display: none;
+}
+
+.v-navigation-drawer--mini-variant .projects-edit-btn {
+  display: none;
+}
+
+.v-navigation-drawer--mini-variant .projects-header {
+  width: 40px !important;
+  height: 40px !important;
+  padding: 8px !important;
+  justify-content: center;
+  border-radius: 12px;
+  margin: 4px auto;
+  background: rgba(var(--primary-rgb), 0.1) !important;
+  border: 1px solid rgba(var(--primary-rgb), 0.2);
+  transition: all 0.2s ease;
+}
+
+.v-navigation-drawer--mini-variant .projects-header .d-flex {
+  justify-content: center;
+  width: 100%;
+}
+
+.v-navigation-drawer--mini-variant .projects-header:hover {
+  background: rgba(var(--primary-rgb), 0.2) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(var(--primary-rgb), 0.2);
+}
+
+.v-navigation-drawer--mini-variant .projects-list-container {
+  display: none;
+}
+
+.v-navigation-drawer--mini-variant .project-item {
+  margin: 2px !important;
+  padding: 4px !important;
+  justify-content: center;
+}
+
+.v-navigation-drawer--mini-variant .project-item .v-list-item__content {
+  display: none;
+}
+
+.v-navigation-drawer--mini-variant .project-delete-btn {
+  display: none;
+}
+
+/* Show projects content on hover over mini sidebar */
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .projects-section {
+  max-height: 650px;
+  margin: 8px;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .projects-header {
+  width: calc(100% - 16px) !important;
+  height: auto !important;
+  padding: 8px 12px !important;
+  justify-content: space-between !important;
+  margin: 8px;
+  background: rgba(var(--primary-rgb), 0.15) !important;
+  border-radius: 12px;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .projects-title {
+  display: block !important;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .header-actions {
+  display: flex !important;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .projects-add-btn {
+  display: inline-flex !important;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .projects-search-btn {
+  display: inline-flex !important;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .projects-list-container {
+  display: block;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .project-item {
+  margin: 2px 4px !important;
+  padding: 4px 12px !important;
+  justify-content: flex-start;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .project-item .v-list-item__content {
+  display: block;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .project-delete-btn {
+  display: inline-flex;
+}
+
+/* Mini mode app actions and user sections centering */
+.v-navigation-drawer--mini-variant .app-action-item {
+  margin: 6px 6px !important;
+  justify-content: center !important;
+  padding: 8px !important;
+  min-height: 40px !important;
+  border-radius: 12px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.v-navigation-drawer--mini-variant .app-action-item .v-list-item__avatar {
+  margin: 0 !important;
+}
+
+.v-navigation-drawer--mini-variant .app-action-item .v-list-item__content {
+  display: none;
+}
+
+.v-navigation-drawer--mini-variant .app-action-item .app-action-btn {
+  display: none;
+}
+
+.v-navigation-drawer--mini-variant .user-item,
+.v-navigation-drawer--mini-variant .guest-item {
+  margin: 6px 6px !important;
+  justify-content: center !important;
+  padding: 8px !important;
+  min-height: 40px !important;
+  border-radius: 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  width: auto !important;
+  background: rgba(var(--primary-rgb), 0.05) !important;
+  border: 1px solid rgba(var(--primary-rgb), 0.1) !important;
+}
+
+.v-navigation-drawer--mini-variant .user-item .v-list-item__avatar,
+.v-navigation-drawer--mini-variant .guest-item .v-list-item__avatar {
+  margin: 0 !important;
+  min-width: 32px !important;
+}
+
+.v-navigation-drawer--mini-variant .user-item .v-list-item__content,
+.v-navigation-drawer--mini-variant .guest-item .v-list-item__content {
+  display: none !important;
+}
+
+.v-navigation-drawer--mini-variant .user-item .user-profile-btn,
+.v-navigation-drawer--mini-variant .user-item .user-logout-btn,
+.v-navigation-drawer--mini-variant .guest-item .guest-login-btn {
+  display: none !important;
+}
+
+/* Show content on hover */
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .app-action-item {
+  margin: 4px 8px !important;
+  justify-content: flex-start !important;
+  padding: 8px 12px !important;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .app-action-item .v-list-item__avatar {
+  margin-right: 12px !important;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .app-action-item .v-list-item__content {
+  display: block;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .app-action-item .app-action-btn {
+  display: inline-flex;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .user-item,
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .guest-item {
+  margin: 4px 8px !important;
+  justify-content: space-between !important;
+  padding: 8px 12px !important;
+  background: rgba(var(--primary-rgb), 0.05) !important;
+  border: 1px solid rgba(var(--primary-rgb), 0.1) !important;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .user-item .v-list-item__avatar,
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .guest-item .v-list-item__avatar {
+  margin-right: 2px !important;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .user-item .v-list-item__content,
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .guest-item .v-list-item__content {
+  display: block !important;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .user-item .user-profile-btn,
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .user-item .user-logout-btn,
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .guest-item .guest-login-btn {
+  display: inline-flex !important;
+}
+
+/* Footer button text visibility */
+.footer-btn-text {
+  transition: all 0.3s ease;
+}
+
+/* Hide footer button text in mini mode */
+.v-navigation-drawer--mini-variant .footer-btn-text {
+  display: none;
+}
+
+/* Show footer button text on hover over mini sidebar */
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .footer-btn-text {
+  display: inline;
+}
+
+/* Hover expansion - ensure it works properly */
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .footer-btn-container {
+  justify-content: flex-start;
+}
+
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .mini-footer-btn {
+  width: auto !important;
+  min-width: auto !important;
+  text-align: left !important;
+  justify-content: flex-start !important;
+}
+
+/* Footer button icon spacing */
+.footer-btn-icon {
+  transition: margin 0.3s ease;
+}
+
+/* No margin in mini mode (icon only) */
+.v-navigation-drawer--mini-variant .footer-btn-icon {
+  margin-right: 0 !important;
+}
+
+/* Add spacing when expanded or hovered */
+.expanded-footer-btn .footer-btn-icon,
+.v-navigation-drawer--mini-variant.v-navigation-drawer--is-mouseover .footer-btn-icon {
+  margin-right: 16px !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .modern-sidebar.full {
+    width: 100vw;
+  }
+  
+  .iconic-logo-title {
+    font-size: 18px;
+  }
+}
+
+/* =============== START SCREEN SIDEBAR VISIBILITY =============== */
+/* Hide sidebar completely on start screen */
+.start-screen .modern-sidebar {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  transform: translateX(-100%) !important;
+  pointer-events: none !important;
+}
+
+/* Content should use full width on start screen */
+.start-screen .v-main {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+/* Remove any sidebar-related spacing on start screen */
+.start-screen .v-main > .v-main__wrap {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+/* Projects Section - Flexible Layout */
+.projects-section {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Guest Start Project Section */
+.guest-start-project {
+  border-top: 1px solid rgba(var(--border-color), 0.2);
+  margin-top: 8px;
+  padding: 8px 12px 16px 12px;
+}
+
+.start-project-item {
+  margin: 6px 8px;
+  border-radius: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  backdrop-filter: blur(5px);
+  padding: 8px 12px;
+  background: linear-gradient(135deg, rgba(var(--success-rgb), 0.08) 0%, rgba(var(--success-rgb), 0.04) 100%);
+}
+
+.start-project-item:hover {
+  background: linear-gradient(135deg, rgba(var(--success-rgb), 0.15) 0%, rgba(var(--success-rgb), 0.08) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(var(--success-rgb), 0.2);
+  margin: 6px 8px;
+}
+
+.start-project-item.nav-item-active {
+  background: linear-gradient(135deg, rgba(var(--success-rgb), 0.2) 0%, rgba(var(--success-rgb), 0.1) 100%);
+  box-shadow: 0 6px 20px rgba(var(--success-rgb), 0.3);
+}
+
+.start-project-item.nav-item-active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 24px;
+  background: linear-gradient(180deg, var(--success-color) 0%, rgba(var(--success-rgb), 0.6) 100%);
+  border-radius: 0 4px 4px 0;
+  box-shadow: 0 2px 8px rgba(var(--success-rgb), 0.4);
+}
+
+/* Dark theme adjustments */
+[data-theme="dark"] .start-project-item {
+  background: linear-gradient(135deg, rgba(var(--success-rgb), 0.12) 0%, rgba(var(--success-rgb), 0.06) 100%);
+}
+
+[data-theme="dark"] .start-project-item:hover {
+  background: linear-gradient(135deg, rgba(var(--success-rgb), 0.2) 0%, rgba(var(--success-rgb), 0.1) 100%);
+  box-shadow: 0 4px 16px rgba(var(--success-rgb), 0.3);
+}
+
+[data-theme="dark"] .start-project-item.nav-item-active {
+  background: linear-gradient(135deg, rgba(var(--success-rgb), 0.25) 0%, rgba(var(--success-rgb), 0.15) 100%);
+  box-shadow: 0 6px 20px rgba(var(--success-rgb), 0.4);
+}
+
+/* Project Search Styling */
+.project-search {
+  border-bottom: 1px solid rgba(var(--border-color), 0.1);
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
+}
+
+/* Search Icon Container */
+.search-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.search-toggle-btn {
+  background: rgba(var(--primary-rgb), 0.1);
+  border: 1px solid rgba(var(--primary-rgb), 0.2);
+  transition: all 0.2s ease;
+}
+
+.search-toggle-btn:hover {
+  background: rgba(var(--primary-rgb), 0.15);
+  border-color: rgba(var(--primary-rgb), 0.3);
+  transform: scale(1.05);
+}
+
+.search-hint {
+  color: var(--text-secondary);
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+/* Search Field Container */
+.search-field-container {
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    max-height: 50px;
+  }
+}
+
+.project-search-field {
+  font-size: 0.8rem;
+}
+
+.project-search-field .v-input__control {
+  min-height: 32px;
+}
+
+.project-search-field .v-text-field__details {
+  display: none;
+}
+
+
+
+/* Dark theme for mini search panel */
+[data-theme="dark"] .v-navigation-drawer--mini-variant .project-search {
+  background: var(--card-background);
+  border-color: rgba(var(--primary-rgb), 0.3);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+@keyframes searchPanelSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+/* Projects List Container - Expand to available space */
+.projects-list-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 200px; /* Minimum height to ensure visibility */
+  max-height: calc(100vh - 150px); /* More generous height calculation - reduced from 200px to 150px */
+  overflow: hidden;
+}
+
+.projects-list {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(var(--primary-rgb), 0.3) transparent;
+}
+
+/* Custom scrollbar for webkit browsers */
+.projects-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.projects-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.projects-list::-webkit-scrollbar-thumb {
+  background: rgba(var(--primary-rgb), 0.3);
+  border-radius: 2px;
+}
+
+.projects-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(var(--primary-rgb), 0.5);
+}
+
+/* Project List Items */
+.project-item {
+  border-radius: 8px;
+  margin: 2px 4px;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.project-item:hover {
+  background: rgba(var(--primary-rgb), 0.08);
+  border-color: rgba(var(--primary-rgb), 0.15);
+  transform: translateX(2px);
+  box-shadow: 0 2px 8px rgba(var(--primary-rgb), 0.1);
+}
+
+.project-item:focus-within,
+.project-item:focus {
+  outline: 2px solid rgba(var(--primary-rgb), 0.4);
+  outline-offset: 1px;
+  background: rgba(var(--primary-rgb), 0.12);
+  border-color: rgba(var(--primary-rgb), 0.25);
+}
+
+.project-name {
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.project-info {
+  font-size: 0.7rem;
+  opacity: 0.7;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.project-delete-btn {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.project-item:hover .project-delete-btn {
+  opacity: 1;
+}
+
+/* Projects More Indicator */
+.projects-more-indicator {
+  text-align: center;
+  border-top: 1px solid rgba(var(--border-color), 0.1);
+  margin-top: 4px;
+  padding-top: 8px;
+}
+
+/* No Projects Found */
+.no-projects-found {
+  text-align: center;
+  padding: 16px 12px;
+}
+
+.no-projects-found .v-icon {
+  opacity: 0.5;
+}
+
+.no-projects-found p {
+  margin: 8px 0 0 0;
+  opacity: 0.7;
+}
+
+/* Dark theme adjustments */
+[data-theme="dark"] .project-item:hover {
+  background: rgba(var(--primary-rgb), 0.12);
+  border-color: rgba(var(--primary-rgb), 0.2);
+}
+
+[data-theme="dark"] .project-search {
+  border-bottom-color: rgba(var(--border-color), 0.2);
+}
+
+[data-theme="dark"] .projects-more-indicator {
+  border-top-color: rgba(var(--border-color), 0.2);
+}
+
+[data-theme="dark"] .search-toggle-btn {
+  background: rgba(var(--primary-rgb), 0.15);
+  border-color: rgba(var(--primary-rgb), 0.25);
+}
+
+[data-theme="dark"] .search-toggle-btn:hover {
+  background: rgba(var(--primary-rgb), 0.2);
+  border-color: rgba(var(--primary-rgb), 0.35);
+}
+
+[data-theme="dark"] .project-item:focus-within,
+[data-theme="dark"] .project-item:focus {
+  outline-color: rgba(var(--primary-rgb), 0.6);
+  background: rgba(var(--primary-rgb), 0.18);
+  border-color: rgba(var(--primary-rgb), 0.35);
+}
+
+[data-theme="dark"] .project-item:hover {
+  box-shadow: 0 2px 8px rgba(var(--primary-rgb), 0.2);
+}
+
+[data-theme="dark"] .projects-list::-webkit-scrollbar-thumb {
+  background: rgba(var(--primary-rgb), 0.4);
+}
+
+[data-theme="dark"] .projects-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(var(--primary-rgb), 0.6);
+}
+
+/* Responsive adjustments for small screens */
+@media (max-height: 600px) {
+  .project-search {
+    margin-bottom: 4px;
+  }
+  
+  .project-item {
+    padding: 4px 12px;
+  }
+  
+  .project-name {
+    font-size: 0.75rem;
+  }
+  
+  .project-info {
+    font-size: 0.65rem;
+  }
+}

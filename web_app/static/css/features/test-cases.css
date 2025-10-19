@@ -1,0 +1,63 @@
+/* =============== TEST CASE TABLE ENHANCEMENTS =============== */
+
+/* Direkte Hervorhebung der Spalten über nth-child */
+.test-case-table .v-data-table__wrapper table tbody tr td:nth-child(2),  /* Question Text */
+.test-case-table .v-data-table__wrapper table tbody tr td:nth-child(3),  /* Answers Text */
+.test-case-table .v-data-table__wrapper table tbody tr td:nth-child(5) { /* Coded Value */
+  background-color: #E3F2FD !important;
+  font-weight: 500 !important;
+  position: relative;
+}
+
+/* Header Hervorhebung */
+.test-case-table .v-data-table__wrapper table thead tr th:nth-child(2),
+.test-case-table .v-data-table__wrapper table thead tr th:nth-child(3),
+.test-case-table .v-data-table__wrapper table thead tr th:nth-child(5) {
+  background-color: #1976D2 !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+/* Hover Effekt */
+.test-case-table .v-data-table__wrapper table tbody tr:hover td:nth-child(2),
+.test-case-table .v-data-table__wrapper table tbody tr:hover td:nth-child(3),
+.test-case-table .v-data-table__wrapper table tbody tr:hover td:nth-child(5) {
+  background-color: #BBDEFB !important;
+}
+
+/* Dark Theme */
+[data-theme="dark"] .test-case-table .v-data-table__wrapper table tbody tr td:nth-child(2),
+[data-theme="dark"] .test-case-table .v-data-table__wrapper table tbody tr td:nth-child(3),
+[data-theme="dark"] .test-case-table .v-data-table__wrapper table tbody tr td:nth-child(5) {
+  background-color: #1565C0 !important;
+  color: white !important;
+}
+
+[data-theme="dark"] .test-case-table .v-data-table__wrapper table thead tr th:nth-child(2),
+[data-theme="dark"] .test-case-table .v-data-table__wrapper table thead tr th:nth-child(3),
+[data-theme="dark"] .test-case-table .v-data-table__wrapper table thead tr th:nth-child(5) {
+  background-color: #0D47A1 !important;
+}
+
+/* Suchfeld Styling */
+.v-expansion-panel-content .v-text-field {
+  max-width: 400px;
+  margin-bottom: 16px;
+} 
+
+/* =============== EMPTY STATE CENTERING =============== */
+/* Empty state for test cases - simple centered approach */
+.empty-state {
+  text-align: center;
+  padding: 60px 40px;
+  background-color: var(--background-secondary);
+  border-radius: 12px;
+  margin: 100px auto !important;
+  max-width: 600px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}

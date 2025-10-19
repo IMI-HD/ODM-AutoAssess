@@ -1,0 +1,130 @@
+/* Main Content Frame */
+.main-content-frame {
+    background-color: var(--trusted-blue-700);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.main-content-frame h1 {
+    font-size: x-large;
+    display: inline;
+    cursor: pointer;
+    margin: 15px;
+    color: var(--white);
+    width: 100%;
+}
+
+.main-content-frame .frame {
+    display: none;
+    padding: 10px;
+    transition: max-height 0.1s ease-out;
+}
+
+.main-content-frame.show .frame {
+    display: block;
+    max-height: 1000px;
+}
+
+.frame1 {
+    border: 6px solid var(--trusted-blue-700);
+    padding: 5px 5px 0 5px;
+    border-radius: 8px;
+}
+
+.frame2 {
+    border: 6px solid var(--teal-700);
+    padding: 5px 5px 0 5px;
+    border-radius: 8px;
+}
+
+.formal_editor{
+    background-color: var(--teal-700);
+}
+/* Toggle Button */
+.toggleButton {
+    background: none;
+    border: none;
+    font-size: x-large;
+    cursor: pointer;
+    margin: 10px;
+}
+
+/* Toggle Arrow */
+.toggle-arrow {
+    font-size: large;
+    margin: 10px;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Frame-Stile */
+.frame {
+    flex: 4;
+    overflow-y: auto;
+    min-height: 800px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: var (--white);
+    text-align: left;
+    h1, h2 {
+        text-align: left;
+    }  
+}
+.frame .method-defs-frame {
+    background-color: var (--white);
+}
+
+/* Tabellenrahmen */
+.table-frame {
+    background-color: var(--white);
+    border: 2px solid var(--gray-300);
+    margin: 5px 0;
+}
+.editable {
+    cursor: pointer;
+    color: var(--trusted-blue-700);
+    text-decoration: underline;    
+}
+
+table{
+    th, td {
+        border: 2px solid var(--gray-100);
+        padding: 8px;
+        text-align: left;
+    }
+    th {
+        background-color: var(--gray-100);
+    }
+}
+
+
+/* Log Frame */
+.log-frame {
+    flex: 1;
+    text-align: left;
+    overflow: auto;
+    min-height: 800px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: var(--gray-100);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.log-frame h1 {
+    font-size: x-large;
+}
+
+/* Nachrichten-Stile */
+.message {
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: var(--gray-50);
+    border-left: 4px solid var(--trusted-blue-500);
+    color: var(--gray-600);
+}

@@ -1,0 +1,130 @@
+/* =============== RESIZABLE DIALOG =============== */
+/* Dialog Layout Verbesserungen */
+.v-dialog {
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+
+.metadata-dialog-card {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  max-height: 90vh !important;
+  overflow: hidden !important;
+}
+
+.dialog-header, .dialog-footer {
+  position: sticky !important;
+  z-index: 20 !important;
+  background-color: var(--background-primary) !important;
+}
+
+.dialog-header {
+  top: 0 !important;
+}
+
+.dialog-footer {
+  bottom: 0 !important;
+}
+
+.v-card__title {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 3 !important;
+  background-color: var(--background-primary) !important;
+}
+
+.v-card__actions {
+  position: sticky !important;
+  bottom: 0 !important;
+  z-index: 3 !important;
+  background-color: var(--background-primary) !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 12px 16px !important;
+}
+
+.v-card__text {
+  flex: 1 1 auto !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  position: relative !important;
+  padding-bottom: 16px !important;
+  height: auto;
+  max-height: none;
+  pointer-events: auto !important;
+}
+
+.resizable-dialog {
+  position: relative !important;
+  height: auto !important;
+  max-height: none !important; 
+  margin: 24px !important;
+  overflow: hidden !important;
+}
+
+.fullscreen-card-content {
+  height: calc(100vh - 132px) !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+
+/* Resize-Handles */
+.resize-handle {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: transparent;
+  z-index: 10;
+}
+
+.resize-handle-se {
+  bottom: 0;
+  right: 0;
+  cursor: se-resize;
+}
+
+.resize-handle-se::after {
+  content: "";
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 12px;
+  height: 12px;
+  border-right: 2px solid rgba(0, 0, 0, 0.5);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.5);
+}
+
+/* Dark mode for Resize-Handle */
+[data-theme="dark"] .resize-handle-se::after {
+  border-right: 2px solid rgba(255, 255, 255, 0.5);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Verbesserte Dialog-Styles */
+.v-dialog:not(.v-dialog--fullscreen) {
+  max-width: 1200px !important;
+  overflow: hidden !important;
+}
+
+.v-dialog > .v-card {
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  max-height: 90vh !important;
+}
+
+.v-dialog--fullscreen {
+  border-radius: 0 !important;
+}
+
+.v-dialog--fullscreen .v-card {
+  min-height: 100vh !important;
+  border-radius: 0 !important;
+}
+
+/* Verhindere, dass Elemente außerhalb des sichtbaren Bereichs anklickbar sind */
+.v-dialog {
+  overflow: hidden !important;
+} 

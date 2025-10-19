@@ -1,0 +1,223 @@
+/* =============== TEST CASES CONTROLS =============== */
+.test-cases-controls {
+  background-color: var(--background-secondary);
+  padding: 16px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+}
+
+/* Improve spacing between controls */
+.test-cases-controls .v-col {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.test-cases-controls .v-text-field .v-input__control {
+  height: 44px !important;
+  min-height: 44px !important;
+}
+
+.test-cases-controls .v-text-field .v-input__slot {
+  height: 44px !important;
+  min-height: 44px !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 0 12px !important;
+}
+
+.test-cases-controls .v-text-field {
+  margin: 0 !important;
+}
+
+.test-cases-controls .v-text-field .v-text-field__details {
+  margin-bottom: 0 !important;
+  min-height: 0 !important;
+}
+
+.test-cases-controls .v-col + .v-col {
+  margin-top: 0;
+}
+
+.test-cases-content {
+  margin-top: 20px;
+}
+
+.test-cases-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.test-cases-content th, 
+.test-cases-content td {
+  border: 1px solid var(--border-color);
+  padding: 8px;
+  text-align: left;
+}
+
+.test-cases-content th {
+  background-color: var(--background-tertiary);
+  font-weight: bold;
+}
+
+.test-cases-content tr:nth-child(even) {
+  background-color: var(--background-secondary);
+}
+
+.test-cases-content tr:hover {
+  background-color: var(--highlight-bg);
+}
+
+/* Keine Test Cases Nachricht */
+.no-test-cases {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-secondary);
+}
+
+.no-test-cases-icon {
+  font-size: 48px;
+  color: var(--border-color);
+  margin-bottom: 16px;
+}
+
+/* Empty state for test cases - simple centered approach */
+.empty-state {
+  text-align: center;
+  padding: 60px 40px;
+  background-color: var(--background-secondary);
+  border-radius: 12px;
+  margin: 100px auto;
+  max-width: 600px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.empty-state-icon {
+  margin-bottom: 24px;
+}
+
+.empty-state-icon .v-icon {
+  font-size: 4rem !important;
+  color: var(--primary-color);
+  opacity: 0.7;
+}
+
+.empty-state-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.empty-state-description {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 400px;
+} 
+
+/* =============== TEST CASE TABLE ENHANCEMENTS =============== */
+/* Hervorhebung für bestimmte Spalten */
+.test-case-table .highlighted-column {
+  background-color: #E3F2FD;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+  width: 100%;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Dunklerer Hintergrund beim Hover */
+.test-case-table tbody tr:hover .highlighted-column {
+  background-color: #BBDEFB;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/* Alternative: Direkte Spalten-Hervorhebung über CSS */
+.test-case-table td:nth-child(2), /* Question Text */
+.test-case-table td:nth-child(3), /* Answers Text */
+.test-case-table td:nth-child(5) { /* Coded Value */
+  background-color: #E3F2FD !important;
+  font-weight: 500;
+}
+
+/* Header-Hervorhebung */
+.test-case-table th:nth-child(2),
+.test-case-table th:nth-child(3),
+.test-case-table th:nth-child(5) {
+  background-color: #1976D2 !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+/* Dark Theme Anpassungen */
+[data-theme="dark"] .test-case-table .highlighted-column {
+  background-color: #1565C0;
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .test-case-table td:nth-child(2),
+[data-theme="dark"] .test-case-table td:nth-child(3),
+[data-theme="dark"] .test-case-table td:nth-child(5) {
+  background-color: #1565C0 !important;
+  color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .test-case-table th:nth-child(2),
+[data-theme="dark"] .test-case-table th:nth-child(3),
+[data-theme="dark"] .test-case-table th:nth-child(5) {
+  background-color: #0D47A1 !important;
+  color: #FFFFFF !important;
+}
+
+/* Suchfeld Styling */
+.v-expansion-panel-content .v-text-field {
+  max-width: 400px;
+}
+
+/* Verbesserte Tabellen-Darstellung */
+.test-case-table {
+  border: 1px solid var(--border-color);
+}
+
+.test-case-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+/* Filter-Highlight für Suchergebnisse */
+.test-case-table .v-data-table__wrapper mark {
+  background-color: #ffeb3b;
+  padding: 2px;
+  border-radius: 2px;
+}
+
+/* Tab Descriptions - More specific selector to override Vuetify tab inheritance */
+.modern-tab .tab-description,
+.v-tab .tab-description {
+  font-size: 10px !important;
+  color: #777 !important;
+  font-weight: 400 !important;
+  margin-top: 3px !important;
+  text-align: center !important;
+  line-height: 1.2 !important;
+  opacity: 0.75 !important;
+  text-transform: lowercase !important;
+  letter-spacing: 0.3px !important;
+  display: block !important; /* Ensure it's displayed as block */
+  pointer-events: none !important; /* Prevent interaction issues */
+}
+
+/* Dark theme support for tab descriptions */
+[data-theme="dark"] .modern-tab .tab-description,
+[data-theme="dark"] .v-tab .tab-description {
+  color: #888 !important;
+  opacity: 0.7 !important;
+} 

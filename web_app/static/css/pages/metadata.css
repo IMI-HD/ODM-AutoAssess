@@ -1,0 +1,262 @@
+/* =============== MODERN METADATA PAGE STYLES =============== */
+
+/* Override the default page styling for modern look */
+.metadata-page {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  min-height: 100vh;
+}
+
+/* Modern Header Section */
+.metadata-header-section {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #ec4899 100%);
+  padding: 32px 24px;
+  margin: -24px -24px 32px -24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.metadata-header-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+  opacity: 0.3;
+}
+
+.metadata-header-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.metadata-icon-container {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.1) 100%);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.metadata-header-text {
+  flex: 1;
+  color: white;
+}
+
+.metadata-page-title {
+  font-size: 32px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  margin: 0 0 8px 0 !important;
+  color: white !important;
+}
+
+.metadata-page-subtitle {
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  opacity: 0.9;
+  margin: 0 !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Modern Main Content */
+.metadata-main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.metadata-main-card {
+  border-radius: 16px !important;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+  background: white !important;
+  overflow: hidden !important;
+}
+
+/* Modern Tabs Styling */
+.metadata-tabs {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
+  background-color: transparent !important;
+}
+
+.metadata-tab {
+  font-weight: 500 !important;
+  text-transform: none !important;
+  font-size: 16px !important;
+  padding: 16px 24px !important;
+  transition: all 0.3s ease !important;
+  color: #64748b !important;
+}
+
+.metadata-tab:hover {
+  background-color: rgba(79, 70, 229, 0.04) !important;
+  color: #4f46e5 !important;
+}
+
+.metadata-tab.v-tab--active {
+  color: #4f46e5 !important;
+  font-weight: 600 !important;
+}
+
+/* Tab Slider Color */
+.metadata-tabs .v-tabs-slider {
+  background-color: #4f46e5 !important;
+  height: 3px !important;
+  border-radius: 2px !important;
+}
+
+/* Modern Subtabs for Redefinition */
+.metadata-subtabs {
+  background-color: #f8f9fa !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.12) !important;
+}
+
+.metadata-subtab {
+  font-weight: 500 !important;
+  text-transform: none !important;
+  font-size: 14px !important;
+  padding: 12px 20px !important;
+  transition: all 0.3s ease !important;
+}
+
+.metadata-subtab:hover {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+.metadata-subtab.success--text {
+  color: #059669 !important;
+}
+
+.metadata-subtab.error--text {
+  color: #dc2626 !important;
+}
+
+/* Tab Content */
+.v-tabs-items {
+  background: transparent !important;
+}
+
+.v-tab-item {
+  padding: 24px !important;
+}
+
+/* Hide the original page title when using modern styling */
+.metadata-page .page-title {
+  display: none !important;
+}
+
+/* Dark Theme Support */
+[data-theme="dark"] .metadata-page {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+}
+
+[data-theme="dark"] .metadata-main-card {
+  background: #2a2a2a !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+[data-theme="dark"] .metadata-tabs {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+[data-theme="dark"] .metadata-tab {
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .metadata-tab:hover {
+  background-color: rgba(124, 58, 237, 0.1) !important;
+  color: #a78bfa !important;
+}
+
+[data-theme="dark"] .metadata-tab.v-tab--active {
+  color: #a78bfa !important;
+}
+
+[data-theme="dark"] .metadata-tabs .v-tabs-slider {
+  background-color: #a78bfa !important;
+}
+
+[data-theme="dark"] .metadata-subtabs {
+  background-color: #333333 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+[data-theme="dark"] .metadata-subtab:hover {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+[data-theme="dark"] .metadata-subtab.success--text {
+  color: #10b981 !important;
+}
+
+[data-theme="dark"] .metadata-subtab.error--text {
+  color: #f87171 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 960px) {
+  .metadata-header-section {
+    padding: 24px 16px;
+    margin: -24px -16px 24px -16px;
+  }
+  
+  .metadata-header-content {
+    gap: 16px;
+  }
+  
+  .metadata-icon-container {
+    width: 64px;
+    height: 64px;
+  }
+  
+  .metadata-page-title {
+    font-size: 24px !important;
+  }
+  
+  .metadata-page-subtitle {
+    font-size: 16px !important;
+  }
+  
+  .metadata-main-content {
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .metadata-header-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+  
+  .metadata-page-title {
+    font-size: 22px !important;
+  }
+  
+  .metadata-page-subtitle {
+    font-size: 14px !important;
+  }
+  
+  .metadata-tab {
+    font-size: 14px !important;
+    padding: 12px 16px !important;
+  }
+  
+  .metadata-subtab {
+    font-size: 13px !important;
+    padding: 10px 16px !important;
+  }
+}

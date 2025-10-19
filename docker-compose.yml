@@ -1,0 +1,84 @@
+# services:
+#   odm-autoassess-app:
+#     container_name: odm-autoassess-container
+#     image: odm-autoassess
+#     build: .
+#     ports:
+#       - "5000:5000"
+#     restart: unless-stopped
+#     environment:
+#       - FLASK_ENV=production
+#       - CELERY_BROKER_URL=redis://redis:6379/0
+#       - result_backend=redis://redis:6379/0
+#     depends_on:
+#       - redis
+#       - celery-worker
+#     command: sh -c "python3 web_app/wsgi.py"
+
+#   celery-worker:
+#     container_name: celery-worker
+#     image: odm-autoassess
+#     build: .
+#     restart: unless-stopped
+#     environment:
+#       - FLASK_ENV=production
+#       - CELERY_BROKER_URL=redis://redis:6379/0
+#       - result_backend=redis://redis:6379/0
+#     depends_on:
+#       - redis
+#     command: sh -c "python3 web_app/worker.py"
+
+#   redis:
+#     container_name: redis
+#     image: redis:alpine
+#     restart: unless-stopped
+#     ports:
+#       - "6379:6379"
+
+
+
+
+services:
+  odm-autoassess-app:
+    container_name: odm-autoassess-container
+    image: odm-autoassess
+    build: .
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - FLASK_ENV=production
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - result_backend=redis://redis:6379/0
+    depends_on:
+      - redis
+      - celery-worker
+    command: sh -c "python3 web_app/wsgi.py"
+    volumes:
+      - ./data:/app/data
+      - ./web_app/app_database.db:/app/web_app/app_database.db
+
+  celery-worker:
+    container_name: celery-worker
+    image: odm-autoassess
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - FLASK_ENV=production
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - result_backend=redis://redis:6379/0
+    depends_on:
+      - redis
+    command: sh -c "python3 web_app/worker.py"
+    volumes:
+      - ./data:/app/data
+      - ./web_app/app_database.db:/app/web_app/app_database.db
+
+  redis:
+    container_name: redis
+    image: redis:alpine
+    restart: unless-stopped
+    ports:
+      - "6379:6379"

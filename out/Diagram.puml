@@ -1,0 +1,540 @@
+@startuml
+package "metadata_processing" {
+  class logging_utils {
+    +info()
+    +error()
+  }
+  class html_utils {
+    +save_test_cases_to_html()
+  }
+  class random_utils {
+    +generate_random_number()
+  }
+  class expression_utils {
+    +calculate_method_value()
+  }
+}
+
+class MainScript {
+  +generate_test_cases()
+}
+
+MainScript -> logging_utils : uses
+MainScript -> html_utils : uses
+MainScript -> random_utils : uses
+MainScript -> expression_utils : uses
+@enduml
+
+
+@startuml
+actor User
+participant "generate_test_cases()" as GTC
+participant "logging.info()" as LogInfo
+participant "save_test_cases_to_html()" as SaveHTML
+participant "calculate_method_value()" as CalcMethod
+participant "generate_random_number()" as GenRandNum
+
+User -> GTC: Start generating test cases
+GTC -> LogInfo: Log start of test case generation
+GTC -> GTC: Initialize lists (item_oid_order, etc.)
+GTC -> GTC: Iterate over item definitions
+GTC -> GenRandNum: Generate random number for data type
+GTC -> CalcMethod: Calculate method value for conditions
+GTC -> SaveHTML: Save test cases to HTML
+GTC -> User: Return generated test cases
+@enduml
+
+@startuml
+start
+:Initialize test_cases, item_oid_order, and other lists;
+:Iterate over item_defs;
+if (ConditionOID and MethodOID are None?) then (yes)
+    :Add to items_with_none_condition_oid;
+else (no)
+    :Add to items_with_condition_oid;
+endif
+
+:Iterate over items_with_none_condition_oid;
+if (CodeListRef is not None?) then (yes)
+    :Select random answer from code list;
+else (no)
+    :Generate random answer based on 
+        DataType and RangeChecks;
+endif
+
+:Iterate over items_with_condition_oid;
+if (ConditionOID is not None?) then (yes)
+    :Calculate condition;
+    if (Condition met?) then (yes)
+        :Generate or select answer;
+    else (no)
+        :Mark item as not visible;
+    endif
+else (no)
+    :Handle MethodOID calculation;
+endif
+
+:Sort test cases by original order;
+:Save test cases to HTML;
+stop
+@enduml
+
+
+@startuml
+start
+:Start generate_test_cases();
+:Initialize lists and variables;
+:Iterate over item definitions;
+
+if (ConditionOID is None?) then (yes)
+  :Add to items_with_none_condition_oid;
+else (no)
+  :Add to items_with_condition_oid;
+endif
+
+:Process items_with_none_condition_oid;
+:Generate random values or select from code list;
+
+:Process items_with_condition_oid;
+if (Condition met?) then (yes)
+  :Generate appropriate response;
+else (no)
+  :Mark as not visible;
+endif
+
+:Sort test cases;
+:Save to HTML;
+stop
+@enduml
+
+
+
+----------------------------------------------------------------
+@startuml
+actor User
+participant "generate_test_cases()" as GTC
+participant "logging.info()" as LogInfo
+participant "save_test_cases_to_html()" as SaveHTML
+participant "calculate_method_value()" as CalcMethod
+participant "generate_random_number()" as GenRandNum
+
+User -> GTC: Start generating test cases
+GTC -> LogInfo: Log start of test case generation
+GTC -> GTC: Initialize lists (item_oid_order, etc.)
+GTC -> GTC: Iterate over item definitions
+alt Item has MethodOID
+    GTC -> CalcMethod: Calculate method value for item
+    GTC -> GTC: Store calculated value in test case
+else No MethodOID
+    GTC -> GenRandNum: Generate random number for data type
+    GTC -> GTC: Store generated value in test case
+end
+GTC -> SaveHTML: Save test cases to HTML
+GTC -> User: Return generated test cases
+@enduml
+
+
+@startuml
+start
+:Initialize test_cases, item_oid_order, and other lists;
+:Iterate over item_defs;
+if (ConditionOID and MethodOID are None?) then (yes)
+    :Add to items_with_none_condition_oid;
+else (no)
+    :Add to items_with_condition_oid;
+endif
+
+:Iterate over items_with_none_condition_oid;
+if (MethodOID is not None?) then (yes)
+    :Calculate method value;
+    :Store calculated value in test case;
+else (no)
+    if (CodeListRef is not None?) then (yes)
+        :Select random answer from code list;
+    else (no)
+        :Generate random answer based on DataType;
+    endif
+endif
+
+:Iterate over items_with_condition_oid;
+if (ConditionOID is not None?) then (yes)
+    :Calculate condition;
+    if (Condition met?) then (yes)
+        :Generate or select answer;
+    else (no)
+        :Mark item as not visible;
+    endif
+else (no)
+    if (MethodOID is not None?) then (yes)
+        :Calculate method value;
+        :Store calculated value in test case;
+    else (no)
+        if (CodeListRef is not None?) then (yes)
+            :Select random answer from code list;
+        else (no)
+            :Generate random answer based on DataType;
+        endif
+    endif
+endif
+
+:Sort test cases by original order;
+:Save test cases to HTML;
+stop
+@enduml
+
+
+@startuml
+
+title Test cases generator
+
+start
+:Start generate_test_cases(),
+Initialize lists and variables,
+Iterate over item definitions;
+
+if (ConditionOID is None?) then (yes)
+  :Check if MethodOID is present;
+  if (MethodOID present?) then (yes)
+    :Calculate method value;
+    :Store calculated value;
+  else (no)
+    if (CodeListRef is not None?) then (yes)
+        :Select random answer from code list;
+    else (no)
+        :Generate random answer based on 
+            DataType and RangeChecks;
+    endif
+  endif
+else (no)
+  :Add to items_with_condition_oid;
+endif
+
+:Process items_with_condition_oid;
+:Calculate condition;
+if (Condition met?) then (yes)
+if (MethodOID present?) then (yes)
+    :Calculate method value;
+    :Store calculated value;
+else (no)
+    if (CodeListRef is not None?) then (yes)
+        :Select random answer from code list;
+    else (no)
+        :Generate random answer based on 
+            DataType and RangeChecks;
+    endif
+endif
+else (no)
+:Mark Item as not visible;
+endif
+
+:Process items_with_Form_or_Group_Coditions;
+if (Condition met?) then (no)
+  :Mark all Items in Form or Group as not visible; 
+else (yes)
+  :No action;
+endif
+:Sort and save test cases;
+stop
+@enduml
+
+
+
+@startuml
+
+title Metadata Extraction and Reorganization Process
+
+start
+
+:Load and Parse XML File;
+
+if (XML Parsing Successful?) then (Yes)
+  :Initialize Logging;
+  
+  :Extract and Sort ODM Information;
+  :Extract and Sort Study Events, Forms, Item Groups, and Items;
+  :Extract and Mark Code Lists, Conditions, and Methods;
+
+  :Reorganize Data Structure;
+  :Create and Format Tables;
+
+  :Generate HTML Report;
+  :Return HTML Content;
+else (No)
+  :Log Error;
+  :Return Error Message;
+endif
+
+stop
+
+@enduml
+
+
+@startuml
+skinparam backgroundColor white
+skinparam clusterBackgroundColor lightgray
+skinparam defaultFontName "trebuchet ms"
+skinparam defaultFontSize 16
+
+package "CDISC ODM File Analyzer" #f9fbe7 {
+    [CDISC ODM File] --> [Extracted Metadata and Rules]: Parsing
+}
+
+package "Test Case Generator" #f6f5f6 {
+    [Generate Test Cases and Log Reports]
+}
+package "Test Execution and Reporting" #f3e5f5 {
+   [Test Execution] --> [Collection of Test Results]
+   [Collection of Test Results]--> [Detailed Reports]  
+}
+
+package "Test Automation Engine" #f8fdff {
+    [Generate Automated Test Scripts]
+}
+
+package "Data Storage" #f6f5f6 {
+    
+    package "User based" {
+        [New Structured Metadata]
+        [Test Cases and Log Reports]
+        [Test Reports]
+    }
+}
+
+package "Flask Web Interface" #e1f5fe {
+    [User Interaction] -down-> [Metadata, Test Cases and Log Reports] : Visualization
+    [User Interaction] -down-> [ Documentaion]: Export
+}
+[User Interaction] -left-> [CDISC ODM File]: Choose File
+[User Interaction] -left-> [User based]: retrieve Data
+
+[Extracted Metadata and Rules] --> [New Structured Metadata]: Saving
+[Generate Test Cases and Log Reports] --> [Test Cases and Log Reports]: Saving
+
+[Extracted Metadata and Rules] --> [Generate Test Cases and Log Reports]: Rule-based
+
+[Test Cases and Log Reports] -down-> [Generate Automated Test Scripts]: Transformation
+[Generate Automated Test Scripts] --> [Test Execution]: Execution
+
+[Detailed Reports] -up-> [Test Reports]: Saving
+
+
+@enduml
+
+@startuml
+skinparam backgroundColor white
+skinparam clusterBackgroundColor lightgray
+skinparam defaultFontName "Trebuchet MS"
+skinparam defaultFontSize 16
+skinparam packageStyle rectangle
+skinparam packageBorderColor black
+skinparam packageBackgroundColor #f9fbe7
+skinparam componentStyle rectangle
+
+' Hauptpaket für alle anderen Pakete
+package "System Overview" {
+    package "CDISC ODM File Analyzer" #f9fbe7 {
+        [CDISC ODM File] --> [Extracted Metadata and Rules] : Parsing
+    }
+
+    package "Test Case Generator" #f6f5f6 {
+        [Generate Test Cases and Log Reports]
+    }
+
+     package "Test Automation Engine" #f8fdff {
+        [Generate Automated Test Scripts]
+    }
+
+    package "Test Execution and Reporting" #f3e5f5 {
+        [Test Execution] --> [Collection of Test Results]
+        [Collection of Test Results] --> [Detailed Reports]
+    }
+
+    package "Data Storage" #e8f5e9 {
+        package "User based" {
+            [New Structured Metadata]
+            [Test Cases and Log Reports]
+            [Test Reports]
+        }
+    }
+}
+
+' Flask Web Interface Paket nach unten verschieben
+package "Flask Web Interface" #e1f5fe {
+    [User Interaction] -down-> [Metadata, Test Cases and Log Reports] : Visualization
+    [User Interaction] -down-> [Documentation] : Export
+}
+
+[CDISC ODM File Analyzer] --> [Test Case Generator] : Rule-based
+[CDISC ODM File Analyzer] -down-> [Data Storage] : Saving
+
+' Verbindungen zwischen den Paketen und Elementen
+[User Interaction] -left-> [CDISC ODM File Analyzer] : Choose File
+[Data Storage] -right-> [User Interaction] : Retrieve Data
+[User Interaction] -left-> [Test Execution and Reporting] : Execution
+
+
+[Generate Test Cases and Log Reports] -down-> [Data Storage] : Saving
+
+
+
+[Test Case Generator] -right-> [Test Automation Engine] : Transformation
+[Test Automation Engine] -down-> [Test Execution and Reporting] 
+
+[Test Execution and Reporting] -down-> [Data Storage] : Saving
+
+@enduml
+
+
+
+@startuml
+skinparam backgroundColor white
+skinparam clusterBackgroundColor lightgray
+skinparam defaultFontName "Trebuchet MS"
+skinparam defaultFontSize 16
+skinparam packageStyle rectangle
+skinparam packageBorderColor black
+skinparam packageBackgroundColor #f9fbe7
+skinparam componentStyle rectangle
+
+' Hauptpaket für alle anderen Pakete
+package "System Overview" {
+
+    ' Linke Seite des Diagramms: CDISC ODM File Analyzer und Test Case Generator
+    package "CDISC ODM File Analyzer" #f9fbe7 {
+        [CDISC ODM File] --> [Extracted Metadata and Rules] : Parsing
+    }
+
+    package "Test Case Generator" #f6f5f6 {
+        [Generate Test Cases and Log Reports]
+    }
+
+    ' Mittlere Position: Data Storage
+    package "Data Storage" #e8f5e9 {
+        package "User based" {
+            [New Structured Metadata]
+            [Test Cases and Log Reports]
+            [Test Reports]
+        }
+    }
+
+    ' Rechte Seite des Diagramms: Test Automation Engine und Test Execution and Reporting
+    package "Test Automation Engine" #f8fdff {
+        [Generate Automated Test Scripts]
+    }
+
+    package "Test Execution and Reporting" #f3e5f5 {
+        [Test Execution] --> [Collection of Test Results]
+        [Collection of Test Results] --> [Detailed Reports]
+    }
+
+}
+
+' Flask Web Interface Paket unten rechts
+package "Flask Web Interface" #e1f5fe {
+    [User Interaction] -down-> [Metadata, Test Cases and Log Reports] : Visualization
+    [User Interaction] -down-> [Documentation] : Export
+}
+
+' Verbindungen zwischen den Paketen und Elementen
+[CDISC ODM File Analyzer] --> [Test Case Generator] : Rule-based
+[CDISC ODM File Analyzer] -down-> [Data Storage] : Saving
+[Generate Test Cases and Log Reports] -down-> [Data Storage] : Saving
+
+[Test Case Generator] -right-> [Test Automation Engine] : Transformation
+[Test Automation Engine] -down-> [Test Execution and Reporting]
+
+[Test Execution and Reporting] -down-> [Data Storage] : Saving
+
+' Verbindungen mit User Interaction
+[User Interaction] -left-> [CDISC ODM File Analyzer] : Choose File
+[Data Storage] -right-> [User Interaction] : Retrieve Data
+[User Interaction] -left-> [Test Execution and Reporting] : Execution
+
+@enduml
+
+
+@startuml
+actor User
+
+User -> "Flask Web Interface": Choose File (CDISC ODM)
+"Flask Web Interface" -> "CDISC ODM File Analyzer": Parse File
+"CDISC ODM File Analyzer" -> "Data Storage": Save Metadata
+"Data Storage" -> "CDISC ODM File Analyzer": Confirmation
+"Flask Web Interface" -> "Test Case Generator": Create Test Cases
+"Test Case Generator" -> "Data Storage": Save Test Cases
+"Data Storage" -> "Flask Web Interface": Display Metadata and Test Cases
+
+User -> "Flask Web Interface": Run Tests
+"Flask Web Interface" -> "Test Automation Engine": Execute Tests
+"Test Automation Engine" -> "Test Execution and Reporting": Selenium Tests
+"Test Execution and Reporting" -> "Chrom Web Driver": Test Execution
+"Chrom Web Driver" -> "Test Execution and Reporting": Test Results
+"Test Execution and Reporting" -> "Data Storage": Save Reports
+
+User -> "Flask Web Interface": View Reports
+"Flask Web Interface" -> "Data Storage": Retrieve Reports
+"Data Storage" -> "Flask Web Interface": Display Reports
+
+@enduml
+
+
+@startuml
+title Test Cases Generator
+
+' Allgemeine Einstellungen für das Diagramm
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontSize 14
+
+' Farbcodierung für Entscheidungsblöcke (Diamanten)
+skinparam activityDiamond {
+  BackgroundColor #FFEB99
+  BorderColor black
+  FontSize 14
+}
+
+' Farbcodierung für Aktionsblöcke (Rechtecke)
+skinparam activity {
+  BackgroundColor #FFEB99
+  BorderColor black
+  FontSize 14
+}
+
+' Farbcodierung für den Endblock
+skinparam end {
+  BackgroundColor #A8E6A3 
+  BorderColor black
+  FontSize 14
+}
+
+start
+
+' Überprüfe, ob eine Bedingung erfüllt ist
+if (Condition met?) then (yes)
+  ' Überprüfe, ob MethodOID vorhanden ist
+  if (MethodOID present?) then (yes) 
+    #A8E6A3 :Calculate method value;
+    #A8E6A3 :Store calculated value;
+  else (no)
+    ' Überprüfe, ob CodeListRef vorhanden ist
+    if (CodeListRef is not None?) then (yes)
+      #A8E6A3 :Select random answer from code list;
+    else (no)
+      #A8E6A3 :Generate random answer based on \nDataType and RangeChecks;
+    endif
+  endif
+else (no)
+  #A8E6A3 :Mark Item as not visible;
+endif
+
+' Überprüfe, ob Form- oder Gruppenkonditionen erfüllt sind
+if (Form or Group Conditions met?) then (no)
+  #A8E6A3 :Mark all Items in Form or Group as not visible;
+else (yes)
+  #A8E6A3 :No action;
+endif
+
+stop
+@enduml
+
+

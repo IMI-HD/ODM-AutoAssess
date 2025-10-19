@@ -1,0 +1,97 @@
+<div id="example-section">
+    <h4>Guidelines</h4>
+    <ul>
+        <li>The editor uses the same syntax as the Python programming language</li>
+        <li>Use <strong>Item1, Item2 Item3</strong>, etc., which will appear in the Item-drop-down menu below as you type</li>
+        <li>Be careful with the difference between a <strong>"True"</strong> as a string and <strong>True</strong> as a Boolean</li>
+        <li>Define <strong>result</strong> as the final output of your calculation. Otherwise the calculation will not work‼️</li>
+    </ul>
+    <h4>Examples</h4>
+    <div class="example-container">
+        <div class="example-item">
+            <h5>Conditional Calculation</h5>
+            <code>
+if (Item1 and Item2 and Item3):
+    result = Item1 + Item2
+else:
+    result = None
+
+Or use <strong>isItemSet()</strong> function:
+
+if (<strong>isItemSet(Item1, Item2, Item3)</strong>):
+    result = Item1 + Item2
+else:
+    result = None
+
+--------------------------------------------
+
+if (isItemSet(Item1, Item2, Item3, Item4, Item5)):
+    result = True
+else:
+    result = False
+            </code>
+        </div>
+        <div class="example-item">
+            <h5>Multiplication and Division</h5>
+            <code>
+result = (Item1 * Item2) / Item3
+            </code>
+        </div>
+        <div class="example-item">
+            <h5>Calculating an Average</h5>
+            <code>
+result = (Item1 + Item2 + Item3 + Item4 + Item5) / 5
+            </code>
+        </div>
+        <div class="example-item">
+            <h5>Checking a Minimum Value</h5>
+            <code>
+if (Item1 == 10):
+    result = Item1
+else:
+    result = None
+            </code>
+        </div>
+        <div class="example-item">
+            <h5>Concatenating Strings</h5>
+            <code>
+result = Item1 + " " + Item2
+            </code>
+        </div>
+        <div class="example-item">
+            <h5>Checking for Null Values</h5>
+            <code>
+if (Item1 is not None):
+    result = Item1
+else:
+    result = None
+            </code>
+        </div>
+        <div class="example-item">
+            <h5>Calculating a Difference</h5>
+            <code>
+if (Item1 => Item2):
+    result = Item1 - Item2
+else:
+    result = None
+            </code>
+        </div>
+        <div class="example-item">
+            <h5>Calculating a Square Root</h5>
+            <code>
+result = math.sqrt(Item1)
+            </code>
+        </div>
+        <div class="example-item">
+            <h5>Multiple Conditions</h5>
+            <code>
+if (Item1 > 11):
+    result = "greater than 10"
+elif (Item1 < 5):
+    result = "less than 5"
+else:
+    result = "between 5 and 10"
+            </code>
+        </div>
+    </div>
+</div>

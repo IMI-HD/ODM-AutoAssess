@@ -1,0 +1,143 @@
+/* =============== FORMULARE =============== */
+.language-selector {
+  min-width: 120px;
+  max-width: 200px;
+}
+
+.v-select.language-selector.v-input--dense .v-input__control {
+  min-height: 36px;
+}
+
+.selected-option {
+  background-color: rgba(25, 118, 210, 0.1) !important;
+  border-left: 4px solid #1976d2 !important;
+}
+
+.selected-answer {
+  background-color: rgba(76, 175, 80, 0.1);
+}
+
+.v-list-item.selected-answer:hover {
+  background-color: rgba(76, 175, 80, 0.2);
+}
+
+.v-list-item:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Ensure dialog textarea is visible in dark mode if applicable */
+.v-dialog .v-textarea textarea {
+  color: inherit;
+}
+
+/* =============== PASSWORD STRENGTH INDICATOR =============== */
+.password-strength-container {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px;
+  background-color: #fafafa;
+}
+
+.password-strength-chip {
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.password-strength-bar {
+  border-radius: 4px;
+}
+
+.password-requirements {
+  color: #666;
+}
+
+.password-requirements span {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 2px;
+}
+
+.password-requirements .v-icon {
+  margin-right: 4px;
+}
+
+.password-requirements .text-success {
+  color: #4caf50 !important;
+}
+
+/* Dark mode support for password strength */
+.theme--dark .password-strength-container {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+.theme--dark .password-requirements {
+  color: #ccc;
+}
+
+/* =============== SUCCESS ANIMATIONS =============== */
+.success-overlay {
+  z-index: 10;
+}
+
+.success-card {
+  max-width: 400px;
+  animation: successSlideIn 0.5s ease-out;
+}
+
+.success-icon {
+  animation: successBounce 0.6s ease-out 0.2s both;
+}
+
+.success-title {
+  color: #4caf50;
+  animation: fadeInUp 0.5s ease-out 0.4s both;
+}
+
+.success-message {
+  color: #666;
+  animation: fadeInUp 0.5s ease-out 0.6s both;
+}
+
+@keyframes successSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes successBounce {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Dark mode support for success animations */
+.theme--dark .success-title {
+  color: #81c784;
+}
+
+.theme--dark .success-message {
+  color: #ccc;
+} 

@@ -1,0 +1,49 @@
+/* Formular-Stile */
+form {
+    margin-bottom: 10px;
+}
+
+.grouped-form .form-group {
+    margin-bottom: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: small;
+    font-weight: bold;
+    color: var(--gray-600);
+}
+
+/* Formular-Eingabeelemente */
+input[type="file"],
+input[type="number"],
+textarea,
+select,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border: 1px solid var(--gray-300);
+    border-radius: 4px;
+    transition: border-color 0.3s;
+}
+
+input[type="file"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus,
+button:hover {
+    border-color: var(--trusted-blue-300);
+    outline: none;
+}
+
+/* Spezielle Button-Stile */
+.file-type-select {
+    appearance: none;
+    background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij4KICA8cGF0aCBkPSJNMTIgNi43bC02IDUtNi01eiIvPgo8L3N2Zz4=') no-repeat right 10px center;
+    background-color: var(--white);
+    background-size: 12px;
+    padding-right: 30px;
+}

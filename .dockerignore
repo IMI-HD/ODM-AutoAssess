@@ -1,0 +1,63 @@
+# Development environment
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+*.md
+
+# Python
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info
+.pytest_cache
+.coverage
+.tox
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Application data (preserve structure but ignore content)
+data/*
+!data/.gitkeep
+!data/condition_table.json
+!data/method_table.json
+!data/new_test_cases.html
+
+# Logs
+logs/*
+*.log
+
+# Browser and Chrome config (keep only essentials)
+config/*
+!config/webdriver.js
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.yml
+dockerfile
+Dockerfile*
+
+# Test outputs
+allure-report/
+test-results/
+selenium_tests/ODM/allure-results/

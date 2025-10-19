@@ -1,0 +1,71 @@
+/* =============== BASISEINSTELLUNGEN =============== */
+[v-cloak] {
+  display: none;
+}
+
+/* Globale Transition für alle Elemente */
+* {
+  transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+/* =============== VUETIFY ANPASSUNGEN =============== */
+.v-application {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+  transition: background-color 0.3s ease, color 0.3s ease !important;
+}
+
+.v-btn {
+  transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease !important;
+}
+
+.v-icon {
+  color: var(--text-primary) !important;
+  transition: color 0.12s ease !important;
+}
+
+.v-list {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.v-list-item {
+  color: var(--text-primary) !important;
+}
+
+.v-list-item:hover {
+  background-color: var(--highlight-bg) !important;
+}
+
+.v-divider {
+  border-color: var(--border-color) !important;
+}
+
+/* Global dark theme overrides for common elements */
+[data-theme="dark"] .v-card {
+  background-color: var(--background-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .v-btn {
+  background-color: var(--background-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .v-text-field .v-input__slot {
+  background-color: var(--background-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .v-text-field .v-label {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .v-select .v-input__slot {
+  background-color: var(--background-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+} 

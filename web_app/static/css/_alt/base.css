@@ -1,0 +1,129 @@
+/* Farbpalette */
+:root {
+    --yellow-50: #F9FAEE;
+
+    --trusted-blue-50: #EBF5FF;
+    --trusted-blue-100: #D0E7FF;
+    --trusted-blue-200: #A1D1FF;
+    --trusted-blue-300: #73BAFF;
+    --trusted-blue-400: #4FA3FF;
+    --trusted-blue-500: #368AFF;
+    --trusted-blue-600: #2f77d6;
+    --trusted-blue-700: #194f85;
+    --trusted-blue-800: #123A57;
+    --trusted-blue-900: #0a3742;
+
+    --gray-50: #F7F7F7;
+    --gray-100: #E7E6E6;
+    --gray-200: #C9C9C9;
+    --gray-300: #B3B3B3;
+    --gray-400: #9C9C9C;
+    --gray-500: #858585;
+    --gray-600: #6E6E6E;
+    --gray-700: #585858;
+    --gray-800: #414141;
+    --gray-900: #2B2B2B;
+
+    --white: #FFFFFF;
+
+    --green-50: #EBF7EE;
+    --green-100: #D0F0D0;
+    --green-200: #A1E0A1;
+    --green-300: #73D173;
+    --green-400: #4FC44F;
+    --green-500: #36B536;
+    --green-600: #2A8A2A;
+    --green-700: #1E681E;
+    --green-800: #124512;
+    --green-900: #062306;
+
+    --orange-50: #FFF3E0;
+    --orange-100: #FFE0B2;
+    --orange-200: #FFCC80;
+    --orange-300: #FFB74D;
+    --orange-400: #FFA726;
+    --orange-500: #FF9800;
+    --orange-600: #FB8C00;
+    --orange-700: #F57C00;
+    --orange-800: #EF6C00;
+    --orange-900: #E65100;
+
+    --beige-50: #FAF3E0;
+    --beige-100: #F5E7B2;
+    --beige-200: #F0D980;
+    --beige-300: #EBCB4D;
+    --beige-400: #E6BF26;
+    --beige-500: #E0B200;
+    --beige-600: #CC9E00;
+    --beige-700: #998100;
+    --beige-800: #665700;
+    --beige-900: #332B00;
+
+    --teal-50: #E0F7FA;
+    --teal-100: #B2EBF2;
+    --teal-200: #80DEEA;
+    --teal-300: #4DD0E1;
+    --teal-400: #26C6DA;
+    --teal-500: #00BCD4;
+    --teal-600: #00ACC1;
+    --teal-700: #0097A7;
+    --teal-800: #00838F;
+    --teal-900: #006064;
+}
+
+/* Allgemeine Stile */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--background-primary);
+    margin: 0;
+    padding: 0;
+    color: var(--text-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Überschriften */
+h1, h2 {
+    margin: 25px 0 5px 0;
+    text-align: center;
+    color: var(--trusted-blue-700);
+}
+
+h1 {
+    font-size: x-large;
+}
+
+h2 {
+    font-size: large;
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+/* Scrollbar-Stile */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--trusted-blue-300);
+    border-radius: 5px;
+    border: 1px solid var(--trusted-blue-100);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--trusted-blue-500);
+}
+
+::-webkit-scrollbar-track {
+    background: var(--trusted-blue-50);
+    border-radius: 0;
+    border: 1px solid var(--trusted-blue-100);
+}
+
+::-webkit-scrollbar-corner {
+    border-radius: 0 5px 5px 0;
+    background: var(--trusted-blue-700);
+}

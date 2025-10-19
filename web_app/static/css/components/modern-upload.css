@@ -1,0 +1,493 @@
+/* =============== MODERN UPLOAD COMPONENT =============== */
+
+.modern-upload-card {
+  border-radius: 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  border: none;
+  box-shadow: 0 20px 40px rgba(102, 126, 234, 0.4);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.modern-upload-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: left 0.6s;
+}
+
+.modern-upload-card:hover::before {
+  left: 100%;
+}
+
+.modern-upload-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(102, 126, 234, 0.5);
+}
+
+.modern-upload-card .v-card__text {
+  color: white;
+  position: relative;
+  z-index: 2;
+  padding: 48px 32px !important;
+}
+
+/* Upload Dropzone */
+.upload-dropzone {
+  border: 3px dashed rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+  padding: 40px 24px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  position: relative;
+  overflow: hidden;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.upload-dropzone::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.upload-dropzone:hover::before {
+  opacity: 1;
+}
+
+.upload-dropzone:hover {
+  border-color: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.upload-dropzone.dragover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+}
+
+/* AddProject Page Specific Styling - Match Start Page */
+.add-project-upload .modern-upload-card {
+  max-width: 700px;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.add-project-upload .modern-upload-card .v-card__text {
+  padding: 40px 24px !important;
+}
+
+/* Override icon colors for AddProject page with better contrast */
+.add-project-upload .v-icon {
+  color: #1e40af !important;
+  opacity: 1 !important;
+}
+
+/* More specific icon color overrides */
+.add-project-upload .v-icon.mdi-cloud-upload-outline,
+.add-project-upload .v-icon.mdi-file-upload-outline,
+.add-project-upload .v-icon.mdi-file-check,
+.add-project-upload .v-icon.mdi-information {
+  color: #1e40af !important;
+}
+
+.add-project-upload .v-icon.mdi-check-circle {
+  color: #047857 !important;
+}
+
+.add-project-upload .v-icon.mdi-alert-circle,
+.add-project-upload .v-icon.mdi-close-circle {
+  color: #b91c1c !important;
+}
+
+.add-project-upload .v-icon.mdi-close {
+  color: #b91c1c !important;
+}
+
+/* Override any Vuetify color classes on icons */
+.add-project-upload .v-icon.white--text {
+  color: #1e40af !important;
+}
+
+.add-project-upload .v-icon.error--text {
+  color: #b91c1c !important;
+}
+
+.add-project-upload .v-icon.success--text {
+  color: #047857 !important;
+}
+
+/* Ultra-specific icon overrides with maximum specificity */
+.add-project-upload .v-card .v-icon,
+.add-project-upload .upload-dropzone .v-icon,
+.add-project-upload .selected-file-card .v-icon,
+.add-project-upload .upload-progress .v-icon,
+.add-project-upload .upload-success .v-icon,
+.add-project-upload .upload-error .v-icon {
+  color: #1e40af !important;
+}
+
+.add-project-upload .upload-success .v-icon {
+  color: #047857 !important;
+}
+
+.add-project-upload .upload-error .v-icon {
+  color: #b91c1c !important;
+}
+
+.add-project-upload .v-btn .v-icon {
+  color: inherit !important;
+}
+
+/* Force override color attribute */
+.add-project-upload i.v-icon[color="white"] {
+  color: #1e40af !important;
+}
+
+.add-project-upload i.v-icon[color="error"] {
+  color: #b91c1c !important;
+}
+
+.add-project-upload i.v-icon[color="success"] {
+  color: #047857 !important;
+}
+
+/* Override text colors for better contrast */
+.add-project-upload h1,
+.add-project-upload h2,
+.add-project-upload h3 {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+}
+
+.add-project-upload p {
+  color: #1e293b !important;
+  font-weight: 600 !important;
+}
+
+.add-project-upload .text--secondary {
+  color: #334155 !important;
+  font-weight: 600 !important;
+}
+
+/* Override specific subtitle and body text elements */
+.add-project-upload .text-subtitle-1,
+.add-project-upload .text-body-1,
+.add-project-upload .text-body-2 {
+  color: #000000 !important;
+  font-weight: 600 !important;
+}
+
+/* Override any remaining gray text */
+.add-project-upload [style*="color: rgba(255,255,255"],
+.add-project-upload [style*="color: rgba(255, 255, 255"] {
+  color: #000000 !important;
+}
+
+/* Force all text in upload section to be black */
+.add-project-upload * {
+  color: #000000 !important;
+}
+
+/* Selected File Card */
+.selected-file-card {
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.selected-file-card .v-card {
+  border: none;
+  background: linear-gradient(135deg, #4caf50 0%, #66bb6a 100%);
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(76, 175, 80, 0.3);
+  transition: all 0.3s ease;
+}
+
+.selected-file-card .v-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(76, 175, 80, 0.4);
+}
+
+/* Upload Progress */
+.upload-progress {
+  padding: 30px;
+  text-align: center;
+}
+
+.upload-progress .v-progress-circular {
+  filter: drop-shadow(0 4px 8px rgba(255, 255, 255, 0.3));
+}
+
+/* Upload Success */
+.upload-success {
+  padding: 30px;
+  animation: successPulse 2s ease-in-out;
+}
+
+@keyframes successPulse {
+  0% { transform: scale(0.8); opacity: 0; }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Upload Error */
+.upload-error {
+  padding: 30px;
+  animation: errorShake 0.5s ease-in-out;
+}
+
+@keyframes errorShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+/* Modern Buttons */
+.modern-upload-card .v-btn {
+  border-radius: 50px;
+  text-transform: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.modern-upload-card .v-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.modern-upload-card .v-btn--outlined {
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  color: white;
+}
+
+.modern-upload-card .v-btn--outlined:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: white;
+}
+
+/* Chip Styling */
+.modern-upload-card .v-chip {
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Icons */
+.modern-upload-card .v-icon {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+/* Dark theme support */
+[data-theme="dark"] .modern-upload-card {
+  background: linear-gradient(135deg, #1e1e2e 0%, #2d1b69 100%);
+  box-shadow: 0 20px 40px rgba(30, 30, 46, 0.5);
+}
+
+[data-theme="dark"] .upload-dropzone {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="dark"] .upload-dropzone:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .selected-file-card .v-card {
+  background: linear-gradient(135deg, #2e7d32 0%, #388e3c 100%);
+}
+
+/* Upload text styling */
+.upload-title {
+  color: white !important;
+}
+
+.upload-subtitle {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.dropzone-title {
+  color: white !important;
+}
+
+.dropzone-subtitle {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Dark theme text colors - ensure proper contrast */
+[data-theme="dark"] .upload-title,
+[data-theme="dark"] .dropzone-title,
+[data-theme="dark"] h2.upload-title {
+  color: #ffffff !important;
+  text-shadow: rgba(0, 0, 0, 0.5) 0px 2px 4px !important;
+}
+
+[data-theme="dark"] .upload-subtitle,
+[data-theme="dark"] .dropzone-subtitle {
+  color: #cbd5e1 !important;
+}
+
+/* Light theme styles for better contrast */
+[data-theme="light"] .modern-upload-card {
+  background: linear-gradient(135deg, #e0f2fe 0%, #f3e5f5 50%, #fff3e0 100%) !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1) !important;
+}
+
+[data-theme="light"] .modern-upload-card .v-card__text {
+  color: #1e293b !important;
+}
+
+[data-theme="light"] .upload-dropzone {
+  border-color: rgba(30, 41, 59, 0.3) !important;
+  background: rgba(30, 41, 59, 0.02) !important;
+}
+
+[data-theme="light"] .upload-dropzone:hover {
+  border-color: rgba(30, 41, 59, 0.5) !important;
+  background: rgba(30, 41, 59, 0.05) !important;
+}
+
+[data-theme="light"] .upload-title,
+[data-theme="light"] .dropzone-title {
+  color: #1e293b !important;
+}
+
+[data-theme="light"] .upload-subtitle,
+[data-theme="light"] .dropzone-subtitle {
+  color: #64748b !important;
+}
+
+[data-theme="light"] .v-icon {
+  color: #475569 !important;
+}
+
+[data-theme="light"] .v-chip {
+  background: rgba(30, 41, 59, 0.05) !important;
+  border-color: rgba(30, 41, 59, 0.2) !important;
+  color: #475569 !important;
+}
+
+[data-theme="light"] .v-btn.white {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border: 1px solid rgba(30, 41, 59, 0.2) !important;
+}
+
+[data-theme="light"] .v-btn.white .v-icon {
+  color: #475569 !important;
+}
+
+/* Start page specific styling for light mode */
+.start-page-upload.modern-upload-card {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 50%, #fef7ff 100%) !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08) !important;
+}
+
+.start-page-upload .v-card__text {
+  color: #0f172a !important;
+}
+
+.start-page-upload .upload-title,
+.start-page-upload .dropzone-title,
+.start-page-upload h2.upload-title {
+  color: #0f172a !important;
+  text-shadow: none !important;
+}
+
+.start-page-upload .upload-subtitle,
+.start-page-upload .dropzone-subtitle {
+  color: #475569 !important;
+}
+
+.start-page-upload .upload-dropzone {
+  border-color: rgba(15, 23, 42, 0.2) !important;
+  background: rgba(15, 23, 42, 0.02) !important;
+}
+
+.start-page-upload .upload-dropzone:hover {
+  border-color: rgba(15, 23, 42, 0.3) !important;
+  background: rgba(15, 23, 42, 0.04) !important;
+}
+
+.start-page-upload .v-icon {
+  color: #334155 !important;
+}
+
+.start-page-upload .v-chip {
+  background: rgba(15, 23, 42, 0.05) !important;
+  border-color: rgba(15, 23, 42, 0.15) !important;
+  color: #475569 !important;
+}
+
+.start-page-upload .v-chip .v-icon {
+  color: #64748b !important;
+}
+
+/* Start page specific styling for dark mode */
+[data-theme="dark"] .start-page-upload.modern-upload-card {
+  background: linear-gradient(135deg, #1e1e2e 0%, #2d1b69 100%) !important;
+  box-shadow: 0 20px 40px rgba(30, 30, 46, 0.5) !important;
+}
+
+[data-theme="dark"] .start-page-upload .v-card__text {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .start-page-upload .upload-title,
+[data-theme="dark"] .start-page-upload .dropzone-title,
+[data-theme="dark"] .start-page-upload h2.upload-title {
+  color: #ffffff !important;
+  text-shadow: rgba(0, 0, 0, 0.5) 0px 2px 4px !important;
+}
+
+[data-theme="dark"] .start-page-upload .upload-subtitle,
+[data-theme="dark"] .start-page-upload .dropzone-subtitle {
+  color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .start-page-upload .upload-dropzone {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  background: rgba(255, 255, 255, 0.03) !important;
+}
+
+[data-theme="dark"] .start-page-upload .upload-dropzone:hover {
+  border-color: rgba(255, 255, 255, 0.6) !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .start-page-upload .v-icon {
+  color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .start-page-upload .v-chip {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .start-page-upload .v-chip .v-icon {
+  color: #cbd5e1 !important;
+}

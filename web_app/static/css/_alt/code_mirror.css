@@ -1,0 +1,55 @@
+.CodeMirror {
+    border: 1px solid #ccc; /* Slightly darker border */
+    font-size: 14px; /* Adjust font size */
+    line-height: 1.6; /* Adjust line height for better readability */
+    width: auto;
+    height: 30vh;
+    background-color: #f9f9f9; /* Light background color */
+    border-radius: 6px; /* Rounded corners */
+    padding: 10px; /* Padding inside the editor */
+    margin: 10px;
+    overflow: auto; /* Allow scrolling if content exceeds max-height */
+}
+
+/* Styles for the linting icon container */
+.CodeMirror-lint-markers {
+    width: 20px; /* Increase width for better visibility */
+}
+
+/* Styles for linting error markers */
+.CodeMirror-lint-marker-error {
+    background-size: 100%;
+    background-image: url('path/to/error-icon.png'); /* Custom error icon */
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Styles for linting warning markers */
+.CodeMirror-lint-marker-warning {
+    background-size: 100%;
+    background-image: url('path/to/warning-icon.png'); /* Custom warning icon */
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Tooltip styles for linting errors */
+.CodeMirror-lint-tooltip-error {
+    background-color: #ffe6e6; /* Light red background */
+    border: 1px solid #ff4d4d; /* Red border */
+    padding: 8px; /* Padding inside the tooltip */
+    border-radius: 4px; /* Rounded corners */
+    color: #ff0000; /* Red text color */
+    font-size: 13px; /* Adjust font size */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for better visibility */
+}
+
+/* Tooltip styles for linting warnings */
+.CodeMirror-lint-tooltip-warning {
+    background-color: #fff4e6; /* Light orange background */
+    border: 1px solid #ffcc00; /* Orange border */
+    padding: 8px; /* Padding inside the tooltip */
+    border-radius: 4px; /* Rounded corners */
+    color: #ff9900; /* Orange text color */
+    font-size: 13px; /* Adjust font size */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for better visibility */
+}

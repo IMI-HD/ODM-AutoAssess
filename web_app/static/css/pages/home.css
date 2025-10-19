@@ -1,0 +1,675 @@
+/* =============== MODERN HOME PAGE STYLES =============== */
+
+/* Modern Home Page Container */
+.modern-home-page {
+  padding: 24px;
+  background: var(--background-primary);
+  min-height: 100vh;
+}
+
+/* Dark theme for home page */
+[data-theme="dark"] .modern-home-page {
+  background: var(--background-primary);
+}
+
+/* Enhanced Header Section */
+.modern-header-section {
+  margin-bottom: 32px;
+}
+
+.header-content {
+  flex: 1;
+}
+
+.header-content .d-flex.align-center {
+  align-items: center !important;
+  min-height: 56px;
+  margin-bottom: 8px !important;
+}
+
+.header-content .d-flex > div:last-child {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 56px;
+  line-height: 1;
+}
+
+.header-icon-container {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(79, 70, 229, 0.25);
+  flex-shrink: 0;
+}
+
+.header-icon {
+  color: white !important;
+}
+
+.header-title {
+  font-size: 32px !important;
+  font-weight: 700 !important;
+  line-height: 1.1 !important;
+  margin: 0 0 2px 0 !important;
+  color: var(--text-primary);
+}
+
+.header-subtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin: 0 !important;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.project-name-subtitle {
+  font-size: 14px;
+  color: var(--primary-color) !important;
+  margin: 4px 0 0 0 !important;
+  font-weight: 500;
+  line-height: 1.2;
+  display: flex;
+  align-items: center;
+  opacity: 0.9;
+}
+
+.project-name-inline {
+  color: var(--primary-color) !important;
+  font-weight: 500;
+  font-size: 0.6em;
+  opacity: 0.9;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+/* Override Vuetify margin classes for better alignment */
+.modern-header-section .d-flex.align-center.mb-2 {
+  align-items: center !important;
+  margin-bottom: 8px !important;
+}
+
+/* Ensure text container aligns perfectly with icon */
+.modern-header-section .header-icon-container + div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: center;
+}
+
+/* Quick Actions */
+.quick-actions {
+  display: flex;
+  align-items: center;
+}
+
+.modern-btn {
+  border-radius: 12px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  padding: 0 24px !important;
+  height: 44px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  background-color: rgba(var(--primary-rgb), 0.1) !important;
+  border: 1px solid rgba(var(--primary-rgb), 0.2) !important;
+}
+
+.modern-btn:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15) !important;
+  background-color: rgba(var(--primary-rgb), 0.15) !important;
+}
+
+/* Dark theme modern buttons */
+[data-theme="dark"] .modern-btn {
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1) !important;
+  background-color: rgba(var(--primary-rgb), 0.2) !important;
+  border: 1px solid rgba(var(--primary-rgb), 0.3) !important;
+}
+
+[data-theme="dark"] .modern-btn:hover {
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.15) !important;
+  background-color: rgba(var(--primary-rgb), 0.3) !important;
+}
+
+/* Ensure button text is visible in dark mode */
+[data-theme="dark"] .modern-btn.v-btn--text {
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .modern-btn.v-btn--text:hover {
+  background-color: rgba(var(--primary-rgb), 0.3) !important;
+}
+
+/* Ensure icons in buttons are visible in dark mode */
+[data-theme="dark"] .modern-btn .v-icon {
+  color: #f8fafc !important;
+}
+
+/* Icon spacing in modern buttons */
+.modern-btn .v-icon {
+  margin-right: 8px !important;
+  margin-left: 0 !important;
+}
+
+/* Modern switch styling to match buttons exactly */
+.modern-switch {
+  border-radius: 12px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  padding: 8px 12px 12px 12px !important;
+  height: 44px !important;
+  align-items: baseline !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  background-color: rgba(var(--primary-rgb), 0.1) !important;
+  border: 1px solid rgba(var(--primary-rgb), 0.2) !important;
+}
+
+.modern-switch:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15) !important;
+  background-color: rgba(var(--primary-rgb), 0.15) !important;
+}
+
+.modern-switch .v-input__control {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  height: 100% !important;
+}
+
+.modern-switch .v-label {
+  font-weight: 600 !important;
+  text-transform: none !important;
+}
+
+.modern-switch .v-input__slot {
+  margin: 0 !important;
+}
+
+/* Icon spacing in modern switch (for consistency) */
+.modern-switch .v-icon {
+  margin-right: 8px !important;
+  margin-left: 0 !important;
+}
+
+/* Dark theme modern switch */
+[data-theme="dark"] .modern-switch {
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1) !important;
+  background-color: rgba(var(--primary-rgb), 0.2) !important;
+  border: 1px solid rgba(var(--primary-rgb), 0.3) !important;
+}
+
+[data-theme="dark"] .modern-switch:hover {
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.15) !important;
+  background-color: rgba(var(--primary-rgb), 0.3) !important;
+}
+
+[data-theme="dark"] .modern-switch .v-label {
+  color: #f8fafc !important;
+  text-transform: none !important;
+}
+
+/* Disabled buttons in dark mode - make them more visually distinct */
+[data-theme="dark"] .modern-btn.v-btn--disabled {
+  background-color: rgba(71, 85, 105, 0.3) !important;
+  border: 1px solid rgba(71, 85, 105, 0.5) !important;
+  color: rgba(203, 213, 225, 0.5) !important;
+  opacity: 0.6 !important;
+}
+
+[data-theme="dark"] .modern-btn.v-btn--disabled .v-icon {
+  color: rgba(203, 213, 225, 0.5) !important;
+}
+
+/* Switch styling in dark mode for better visibility */
+[data-theme="dark"] .v-input--switch .v-input__slot {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .v-input--switch .v-input__slot .v-label {
+  color: var(--text-primary) !important;
+}
+
+/* Switch styling in dark mode for better visibility */
+[data-theme="dark"] .v-input--switch .v-input__slot {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .v-input--switch .v-input__slot .v-label {
+  color: var(--text-primary) !important;
+}
+
+/* Button color overrides in dark mode for better visibility */
+[data-theme="dark"] .v-btn.success {
+  background-color: #4caf50 !important;
+  color: white !important;
+  border-color: #4caf50 !important;
+}
+
+[data-theme="dark"] .v-btn.success:hover {
+  background-color: #45a049 !important;
+  border-color: #45a049 !important;
+}
+
+[data-theme="dark"] .v-btn.info {
+  background-color: #2196f3 !important;
+  color: white !important;
+  border-color: #2196f3 !important;
+}
+
+[data-theme="dark"] .v-btn.info:hover {
+  background-color: #1976d2 !important;
+  border-color: #1976d2 !important;
+}
+
+[data-theme="dark"] .v-btn.primary:not(.v-btn--outlined) {
+  background-color: #6366f1 !important;
+  color: white !important;
+  border-color: #6366f1 !important;
+}
+
+[data-theme="dark"] .v-btn.primary:not(.v-btn--outlined):hover {
+  background-color: #5855eb !important;
+  border-color: #5855eb !important;
+}
+
+[data-theme="dark"] .v-btn.secondary {
+  background-color: #8b5cf6 !important;
+  color: white !important;
+  border-color: #8b5cf6 !important;
+}
+
+[data-theme="dark"] .v-btn.secondary:hover {
+  background-color: #7c3aed !important;
+  border-color: #7c3aed !important;
+}
+
+/* Outlined button variants in dark mode */
+[data-theme="dark"] .v-btn.success.v-btn--outlined {
+  background-color: transparent !important;
+  color: #4caf50 !important;
+  border-color: #4caf50 !important;
+}
+
+[data-theme="dark"] .v-btn.success.v-btn--outlined:hover {
+  background-color: rgba(76, 175, 80, 0.1) !important;
+}
+
+/* Enhanced AI Generation switch styling in dark mode */
+[data-theme="dark"] .v-input--switch .v-input__control .v-input__slot .v-input--switch__track {
+  background-color: rgba(71, 85, 105, 0.5) !important;
+}
+
+[data-theme="dark"] .v-input--switch .v-input__control .v-input__slot .v-input--switch__thumb {
+  background-color: rgba(203, 213, 225, 0.8) !important;
+}
+
+/* Active state - make it light up with color in light mode */
+.v-input--switch.v-input--is-dirty .v-input__control .v-input__slot .v-input--switch__track {
+  background-color: var(--primary-color) !important; /* Primary color for active state */
+  opacity: 0.8 !important;
+}
+
+.v-input--switch.v-input--is-dirty .v-input__control .v-input__slot .v-input--switch__thumb {
+  background-color: var(--primary-color) !important; /* Primary thumb when active */
+}
+
+.v-input--switch.v-input--is-dirty .v-input__control .v-input__slot .v-label {
+  color: var(--primary-color) !important; /* Primary label when active */
+  font-weight: 600 !important;
+}
+
+/* Active state - make it light up with color */
+[data-theme="dark"] .v-input--switch.v-input--is-dirty .v-input__control .v-input__slot .v-input--switch__track {
+  background-color: #ff9800 !important; /* Orange color for active state */
+  opacity: 0.8 !important;
+}
+
+[data-theme="dark"] .v-input--switch.v-input--is-dirty .v-input__control .v-input__slot .v-input--switch__thumb {
+  background-color: #ff9800 !important; /* Orange thumb when active */
+}
+
+[data-theme="dark"] .v-input--switch.v-input--is-dirty .v-input__control .v-input__slot .v-label {
+  color: #ff9800 !important; /* Orange label when active */
+  font-weight: 600 !important;
+}
+
+/* Section Headers */
+.section-header {
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.section-title {
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  margin: 0 0 8px 0 !important;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+}
+
+.section-icon {
+  margin-right: 12px !important;
+  font-size: 20px !important;
+}
+
+.section-subtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin: 0;
+  font-weight: 500;
+  line-height: 1.5;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+/* Add decorative line under section headers */
+.section-header::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  border-radius: 2px;
+}
+
+/* Dark theme adjustments */
+[data-theme="dark"] .section-title {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f472b6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme="dark"] .section-icon {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+/* Modern Statistics Card */
+.modern-stats-card {
+  border-radius: 20px !important;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%) !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Reduce padding between section header and statistics cards */
+.modern-stats-card .v-card__text {
+  padding: 24px 24px 24px 24px !important;
+}
+
+/* Adjust spacing for statistics section */
+.statistics-section .section-header {
+  margin-bottom: 16px !important;
+}
+
+/* Increase spacing for Data Overview section */
+.section-header.mb-4 {
+  margin-bottom: 32px !important;
+}
+
+/* Normalize spacing for File Details section to match other sections */
+.details-section .section-header.mb-4 {
+  margin-bottom: 24px !important;
+}
+
+/* Adjust top margin of the details grid to create consistent spacing */
+.details-section .modern-details-grid {
+  margin-top: 8px !important;
+}
+
+/* Modern Tabs Styling for Pages */
+.modern-tab {
+  font-weight: 500 !important;
+  text-transform: none !important;
+  font-size: 16px !important;
+  padding: 16px 24px !important;
+  transition: all 0.3s ease !important;
+  color: #64748b !important;
+}
+
+.modern-tab:hover {
+  background-color: rgba(79, 70, 229, 0.04) !important;
+  color: #4f46e5 !important;
+}
+
+.modern-tab.v-tab--active {
+  color: #4f46e5 !important;
+  font-weight: 600 !important;
+}
+
+/* Modern Subtabs Styling */
+.modern-subtab {
+  font-weight: 500 !important;
+  text-transform: none !important;
+  font-size: 14px !important;
+  padding: 12px 20px !important;
+  transition: all 0.3s ease !important;
+}
+
+.modern-subtab:hover {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+.modern-subtab.success--text {
+  color: #059669 !important;
+}
+
+.modern-subtab.error--text {
+  color: #dc2626 !important;
+}
+
+/* Tab content styling */
+.v-tabs-items {
+  background: transparent !important;
+}
+
+.v-tab-item {
+  padding: 24px !important;
+}
+
+/* Dark theme support for tabs */
+[data-theme="dark"] .modern-tab {
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .modern-tab:hover {
+  background-color: rgba(124, 58, 237, 0.1) !important;
+  color: #a78bfa !important;
+}
+
+[data-theme="dark"] .modern-tab.v-tab--active {
+  color: #a78bfa !important;
+}
+
+[data-theme="dark"] .modern-subtab:hover {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+[data-theme="dark"] .modern-subtab.success--text {
+  color: #10b981 !important;
+}
+
+[data-theme="dark"] .modern-subtab.error--text {
+  color: #f87171 !important;
+}
+
+.modern-stats-card:hover {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Dark theme support */
+[data-theme="dark"] .modern-stats-card {
+  background: linear-gradient(135deg, #2a2a2a 0%, #333333 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Modern Details Grid */
+.modern-details-grid {
+  margin: 0 -12px;
+}
+
+.modern-card-wrapper {
+  padding: 0 12px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensure card content fills the card properly */
+.modern-detail-card .v-card__text {
+  flex-grow: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+}
+
+/* Center content only in metadata structure card (the one with v-avatar/icon) */
+.modern-detail-card .v-card__text:has(.v-avatar) {
+  align-items: center !important;
+  text-align: center !important;
+}
+
+.modern-detail-card .v-card__text .v-avatar {
+  align-self: center !important;
+}
+
+.modern-detail-card {
+  border-radius: 16px !important;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  background: linear-gradient(135deg, #ffffff 0%, #fafbfc 100%) !important;
+  height: 100% !important;
+  min-height: 280px !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.modern-detail-card:hover {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15) !important;
+  transform: translateY(-4px) !important;
+  border-color: rgba(79, 70, 229, 0.2) !important;
+}
+
+/* Dark theme support for detail cards */
+[data-theme="dark"] .modern-detail-card {
+  background: linear-gradient(135deg, #2a2a2a 0%, #343434 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #f8fafc !important; /* Ensure text is visible */
+}
+
+[data-theme="dark"] .modern-detail-card .header-title,
+[data-theme="dark"] .modern-detail-card .section-title {
+  color: #f8fafc !important; /* High contrast for titles */
+}
+
+[data-theme="dark"] .modern-detail-card:hover {
+  border-color: rgba(124, 58, 237, 0.3) !important;
+}
+
+/* Modern Actions Card */
+.modern-actions-card {
+  border-radius: 20px !important;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%) !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+
+.actions-title {
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  color: var(--text-primary);
+}
+
+.actions-subtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.modern-action-btn {
+  border-radius: 12px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  padding: 0 24px !important;
+  height: 48px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.modern-action-btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Dark theme support for actions */
+[data-theme="dark"] .modern-actions-card {
+  background: linear-gradient(135deg, #2a2a2a 0%, #333333 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Upload Section */
+.upload-section {
+  margin-top: 24px;
+}
+
+/* Responsive Design */
+@media (max-width: 960px) {
+  .modern-home-page {
+    padding: 16px;
+  }
+  
+  .header-title {
+    font-size: 28px !important;
+  }
+  
+  .actions-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .modern-action-btn {
+    width: 100%;
+  }
+  
+  .quick-actions {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-end;
+  }
+}
+
+.quick-start-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.9) 0%, rgba(118, 75, 162, 0.9) 100%);
+  z-index: 1;
+}
+
+.quick-start-card .v-card__text {
+  position: relative;
+  z-index: 2;
+}
+
+.quick-start-card .v-btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.quick-start-card .v-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}

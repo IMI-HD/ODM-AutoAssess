@@ -1,0 +1,197 @@
+/* =============== KARTEN =============== */
+.v-card {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+  box-shadow: var(--card-shadow) !important;
+}
+
+/* =============== STATISTIK-KARTEN =============== */
+.stat-card {
+  border-radius: 8px;
+  background-color: var(--background-primary);
+  color: var(--text-primary);
+  box-shadow: var(--card-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  height: 100%;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Clickable Statistic Cards */
+.stat-card-clickable {
+  cursor: pointer;
+  position: relative;
+}
+
+.stat-card-clickable:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+.stat-navigate-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 8px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.stat-card-clickable:hover .stat-navigate-hint {
+  opacity: 1;
+}
+
+.stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.stat-value {
+  font-size: 54px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  margin-bottom: 8px !important;
+}
+
+.stat-label {
+  font-size: 16px !important;
+  color: var(--text-secondary) !important;
+  line-height: 1.2 !important;
+  font-weight: 400 !important;
+}
+
+/* Combined Stats Layout */
+.combined-stats {
+  width: 100%;
+}
+
+.stat-label-small {
+  font-size: 16px !important;
+  color: var(--text-secondary) !important;
+  line-height: 1.2 !important;
+  font-weight: 400 !important;
+}
+
+.stat-label-main {
+  font-size: 16px !important;
+  color: var(--text-secondary) !important;
+  font-weight: 400 !important;
+  line-height: 1.2 !important;
+}
+
+.combined-stats .stat-value {
+  font-size: 54px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  margin-bottom: 8px !important;
+}
+
+/* Farb-Leisten für die Statistik-Karten */
+.blue-progress-bar {
+  height: 4px;
+  background-color: var(--primary-color);
+  border-radius: 0 0 8px 8px;
+}
+
+.green-progress-bar {
+  height: 4px;
+  background-color: var(--success-color);
+  border-radius: 0 0 8px 8px;
+}
+
+.cyan-progress-bar {
+  height: 4px;
+  background-color: var(--info-color);
+  border-radius: 0 0 8px 8px;
+}
+
+.amber-progress-bar {
+  height: 4px;
+  background-color: var(--warning-color);
+  border-radius: 0 0 8px 8px;
+}
+
+/* About Page Styles */
+.about-card {
+  border-radius: 16px !important;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.tech-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Export Cards */
+.export-card {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 12px !important;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.export-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15) !important;
+}
+
+.selected-format {
+  border: 3px solid #1976d2 !important;
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%) !important;
+}
+
+.preview-card {
+  min-height: 300px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.preview-details {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.download-section {
+  background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
+}
+
+/* =============== DARK MODE FIXES FOR PREVIEW CARDS =============== */
+[data-theme="dark"] .preview-card {
+  background: linear-gradient(135deg, var(--background-secondary) 0%, var(--background-tertiary) 100%) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .preview-details {
+  background: rgba(var(--background-tertiary-rgb), 0.8) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .export-card {
+  background-color: var(--background-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .selected-format {
+  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.2) 0%, rgba(var(--primary-rgb), 0.3) 100%) !important;
+  border-color: var(--primary-color) !important;
+}
+
+[data-theme="dark"] .download-section {
+  background: linear-gradient(135deg, rgba(var(--success-rgb), 0.1) 0%, rgba(var(--success-rgb), 0.2) 100%) !important;
+} 

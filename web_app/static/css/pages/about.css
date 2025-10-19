@@ -1,0 +1,566 @@
+/* =============== ABOUT PAGE STYLES =============== */
+
+/* Modern Tab Header Styling */
+.modern-tab-header {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 8px 0;
+  border-radius: 12px 12px 0 0;
+}
+
+.modern-tab-content-wrapper {
+  background: #ffffff;
+  border-radius: 0 0 12px 12px;
+}
+
+.tab-content-inner {
+  padding: 32px 24px;
+  min-height: 400px;
+}
+
+/* Enhance tab spacing */
+.modern-tab-header .v-tabs {
+  margin: 0 !important;
+}
+
+.modern-tab-header .v-tabs .v-tab {
+  margin: 0 4px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.modern-tab-header .v-tabs .v-tab:hover {
+  background-color: rgba(79, 70, 229, 0.08) !important;
+}
+
+.modern-tab-header .v-tabs .v-tab--active {
+  background-color: rgba(79, 70, 229, 0.12) !important;
+  color: #4f46e5 !important;
+  font-weight: 600 !important;
+}
+
+/* Dark theme support */
+[data-theme="dark"] .modern-tab-header {
+  background: linear-gradient(135deg, #374151 0%, #4b5563 100%);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .modern-tab-content-wrapper {
+  background: #1e293b;
+}
+
+[data-theme="dark"] .modern-tab-header .v-tabs .v-tab:hover {
+  background-color: rgba(167, 139, 250, 0.12) !important;
+}
+
+[data-theme="dark"] .modern-tab-header .v-tabs .v-tab--active {
+  background-color: rgba(167, 139, 250, 0.2) !important;
+  color: #a78bfa !important;
+}
+
+.about-timeline .v-timeline-[data-theme="dark"] .v-tabs-items {
+  background-color: var(--background-secondary) !important;
+}
+
+[data-theme="dark"] .v-tab {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .v-tab--active {
+  color: var(--primary-color) !important;
+}
+
+/* Page Title and General Text Styling */
+[data-theme="dark"] .page-title {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .page-content {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .text-h4,
+[data-theme="dark"] .text-h5,
+[data-theme="dark"] .text-h6 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .text-body-1,
+[data-theme="dark"] .text-body-2 {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .text-caption {
+  color: var(--text-secondary) !important;
+}
+
+/* Feature Cards in Application Features Guide */
+[data-theme="dark"] .feature-card {
+  background-color: var(--background-tertiary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .feature-card .v-card-text {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .about-section-card {
+  background-color: var(--background-tertiary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .font-weight-bold {
+  color: var(--text-primary) !important;
+}
+
+/* Button Text in Dark Mode */
+[data-theme="dark"] .v-btn:not(.v-btn--text):not(.v-btn--outlined) {
+  color: white !important;
+}
+
+[data-theme="dark"] .v-btn--outlined {
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+/* Timeline styling in dark mode */
+[data-theme="dark"] .v-timeline-item .v-card {
+  background-color: var(--background-tertiary) !important;
+}
+
+[data-theme="dark"] .v-timeline-item .v-card-title,
+[data-theme="dark"] .v-timeline-item .v-card-text {
+  color: var(--text-primary) !important;
+}
+
+/* List items in dark mode */
+[data-theme="dark"] .v-list-item-title {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .v-list-item-subtitle {
+  color: var(--text-secondary) !important;
+}
+
+.tech-chips .v-chip {
+  margin: 4px;
+  transition: transform 0.2s;
+}
+
+.tech-chips .v-chip:hover {
+  transform: scale(1.05);
+}
+
+.feature-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Additional About Page Styles */
+.about-card {
+  border-radius: 12px;
+}
+
+.about-step-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+}
+
+.about-section-card {
+  margin-bottom: 8px;
+}
+
+.about-section-card:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+/* Timeline specific improvements */
+.v-timeline-item__body {
+  margin-top: 8px;
+}
+
+.v-timeline-item__dot {
+  margin-top: 8px;
+}
+
+/* Tab content padding */
+.v-tabs-items .v-tab-item {
+  min-height: 400px;
+}
+
+/* Dark Mode Fixes for About Page */
+[data-theme="dark"] .about-section-card:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .v-card {
+  background-color: var(--background-secondary) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .v-card-title,
+[data-theme="dark"] .v-card-text {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .text-h3,
+[data-theme="dark"] .text-h4,
+[data-theme="dark"] .text-h5,
+[data-theme="dark"] .text-h6 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .text-body-1,
+[data-theme="dark"] .text-body-2 {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .v-list-item-title {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .v-tabs {
+  background-color: var(--background-tertiary) !important;
+}
+
+[data-theme="dark"] .v-tab {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .v-tab.v-tab--active {
+  color: var(--primary-color) !important;
+}
+
+[data-theme="dark"] .v-expansion-panels {
+  background-color: var(--background-secondary) !important;
+}
+
+[data-theme="dark"] .v-expansion-panel-header {
+  color: var(--text-primary) !important;
+  background-color: var(--background-tertiary) !important;
+}
+
+[data-theme="dark"] .v-expansion-panel-content {
+  background-color: var(--background-secondary) !important;
+  color: var(--text-secondary) !important;
+}
+
+/* =============== ENHANCED APPLICATION FEATURES GUIDE FIXES =============== */
+/* Main heading for Application Features Guide */
+[data-theme="dark"] .text-center .text-h4 {
+  color: var(--text-primary) !important;
+}
+
+/* Feature sections within expansion panels */
+[data-theme="dark"] .v-expansion-panel-content .v-card-text h4 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .v-expansion-panel-content .v-card-text p {
+  color: var(--text-secondary) !important;
+}
+
+/* =============== ALL FEATURE BOXES - COMPREHENSIVE DARK MODE =============== */
+/* Main feature card styling */
+[data-theme="dark"] .feature-card {
+  background-color: #2d3748 !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .feature-card.about-section-card {
+  background-color: #2d3748 !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .feature-card:hover,
+[data-theme="dark"] .feature-card.about-section-card:hover {
+  background-color: var(--background-secondary) !important;
+  box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.15) !important;
+  border-color: rgba(var(--primary-rgb), 0.3) !important;
+  transform: translateY(-2px);
+}
+
+/* All card text content */
+[data-theme="dark"] .feature-card .v-card-text,
+[data-theme="dark"] .about-section-card .v-card-text {
+  color: var(--text-secondary) !important;
+}
+
+/* Feature name and description text */
+[data-theme="dark"] .feature-card .font-weight-bold,
+[data-theme="dark"] .about-section-card .font-weight-bold {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .feature-card .text-caption,
+[data-theme="dark"] .about-section-card .text-caption {
+  color: var(--text-secondary) !important;
+  opacity: 0.9;
+}
+
+/* Enhanced contrast for feature descriptions */
+[data-theme="dark"] .feature-card p.text-caption,
+[data-theme="dark"] .about-section-card p.text-caption {
+  color: #4a4b4d !important;
+  font-weight: 400;
+}
+
+/* =============== VUETIFY THEME SPECIFIC FIXES =============== */
+/* Target the specific Vuetify dark theme elements */
+.theme--dark .v-card.feature-card .v-card__text p.text-caption,
+.theme--dark .v-card.about-section-card .v-card__text p.text-caption {
+  color: #75797e !important;
+  font-weight: 400;
+}
+
+.theme--dark .v-card.feature-card .v-card__text,
+.theme--dark .v-card.about-section-card .v-card__text {
+  color: #6c6f72 !important;
+}
+
+.theme--dark .v-card.feature-card,
+.theme--dark .v-card.about-section-card {
+  background-color: #2d3748 !important;
+}
+
+/* Feature names in Vuetify dark theme */
+.theme--dark .v-card.feature-card .font-weight-bold,
+.theme--dark .v-card.about-section-card .font-weight-bold {
+  color: #747b81 !important;
+}
+
+/* Main section descriptions */
+.theme--dark .v-card__text p.text-body-1 {
+  color: #cbd5e1 !important;
+}
+
+.theme--dark .v-card__text h4.text-h6 {
+  color: #5b636b !important;
+}
+
+/* =============== SPECIFIC HTML STRUCTURE TARGETING =============== */
+/* Target the exact structure from the HTML */
+.theme--dark .v-sheet.feature-card.about-section-card {
+  background-color: #2d3748 !important;
+}
+
+.theme--dark .v-sheet.feature-card.about-section-card .v-card__text.pa-2 {
+  color: #f8fafc !important;
+}
+
+.theme--dark .v-sheet.feature-card.about-section-card .pa-2 p.text-caption.mb-0 {
+  color: #e2e8f0 !important;
+  font-weight: 400;
+}
+
+.theme--dark .v-sheet.feature-card.about-section-card .d-flex .font-weight-bold {
+  color: #f8fafc !important;
+}
+
+/* Row and column containers */
+.theme--dark .row .col-md-6 .v-card.feature-card,
+.theme--dark .row .col-12 .v-card.feature-card {
+  background-color: #2d3748 !important;
+}
+
+/* Ensure all paragraph elements in feature cards are visible */
+.theme--dark .feature-card p,
+.theme--dark .about-section-card p {
+  color: #e2e8f0 !important;
+}
+
+/* =============== OUTLINED SHEET SPECIFIC FIXES =============== */
+/* Target the exact v-sheet--outlined structure */
+.theme--dark .v-sheet--outlined.feature-card.about-section-card {
+  background-color: #2d3748 !important;
+  border-color: rgba(124, 58, 237, 0.3) !important;
+}
+
+.theme--dark .v-card.v-sheet.v-sheet--outlined.feature-card.about-section-card {
+  background-color: #2d3748 !important;
+  border-color: rgba(124, 58, 237, 0.3) !important;
+}
+
+/* Specific targeting for the AI-Powered Generation and similar cards */
+.theme--dark .mb-2.feature-card.about-section-card.v-card.v-sheet.v-sheet--outlined {
+  background-color: #2d3748 !important;
+  border: 1px solid rgba(124, 58, 237, 0.3) !important;
+}
+
+/* Text content within outlined cards */
+.theme--dark .v-sheet--outlined.feature-card .v-card__text,
+.theme--dark .v-sheet--outlined.about-section-card .v-card__text {
+  color: #f8fafc !important;
+}
+
+.theme--dark .v-sheet--outlined.feature-card .v-card__text p.text-caption,
+.theme--dark .v-sheet--outlined.about-section-card .v-card__text p.text-caption {
+  color: #e2e8f0 !important;
+}
+
+.theme--dark .v-sheet--outlined.feature-card .font-weight-bold,
+.theme--dark .v-sheet--outlined.about-section-card .font-weight-bold {
+  color: #f8fafc !important;
+}
+
+/* =============== MAXIMUM SPECIFICITY OVERRIDES =============== */
+/* Override Vuetify's default outlined card background */
+.v-application .theme--dark .v-sheet.v-sheet--outlined.feature-card.about-section-card {
+  background-color: #2d3748 !important;
+}
+
+.v-application .theme--dark .v-card.v-sheet.v-sheet--outlined.theme--dark {
+  background-color: #2d3748 !important;
+}
+
+/* Force background for all outlined feature cards */
+.theme--dark .v-sheet--outlined {
+  background-color: #2d3748 !important;
+}
+
+/* Specifically target the AI-Powered Generation card structure */
+.theme--dark .mb-2.feature-card.about-section-card.v-sheet--outlined.theme--dark {
+  background-color: #2d3748 !important;
+  background: #2d3748 !important;
+}
+
+/* Feature icon and text alignment */
+[data-theme="dark"] .feature-card .d-flex span,
+[data-theme="dark"] .about-section-card .d-flex span {
+  color: var(--text-primary) !important;
+}
+
+/* Outlined cards (general feature cards) */
+[data-theme="dark"] .v-card[outlined] {
+  background-color: var(--background-tertiary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* All paragraphs within feature cards */
+[data-theme="dark"] .feature-card p,
+[data-theme="dark"] .about-section-card p {
+  color: var(--text-secondary) !important;
+}
+
+/* Card padding and margins preserved with proper colors */
+[data-theme="dark"] .feature-card .pa-2,
+[data-theme="dark"] .about-section-card .pa-2 {
+  color: inherit !important;
+}
+
+/* Ensure all nested elements inherit proper colors */
+[data-theme="dark"] .feature-card *,
+[data-theme="dark"] .about-section-card * {
+  border-color: var(--border-color) !important;
+}
+
+/* Navigation buttons in feature sections */
+[data-theme="dark"] .v-btn[outlined] {
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+[data-theme="dark"] .v-btn[outlined]:hover {
+  background-color: rgba(var(--primary-rgb), 0.1) !important;
+}
+
+/* Section titles within expansion panels */
+[data-theme="dark"] .v-expansion-panel-header span {
+  color: var(--text-primary) !important;
+}
+
+/* Flat cards within expansion panels */
+[data-theme="dark"] .v-expansion-panel-content .v-card[flat] {
+  background-color: transparent !important;
+}
+
+/* Technical Info section (Development Information) */
+[data-theme="dark"] .text-h5 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] strong {
+  color: var(--text-primary) !important;
+}
+
+/* =============== ADDITIONAL FEATURE BOXES COVERAGE =============== */
+/* All card variants in Application Features Guide */
+[data-theme="dark"] .v-expansion-panel-content .v-card[outlined] {
+  background-color: var(--background-tertiary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .v-expansion-panel-content .v-card[outlined]:hover {
+  background-color: var(--background-secondary) !important;
+  box-shadow: 0 2px 8px rgba(var(--primary-rgb), 0.1) !important;
+}
+
+/* All text within expansion panel cards */
+[data-theme="dark"] .v-expansion-panel-content .v-card .v-card-text {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .v-expansion-panel-content .v-card .v-card-text p {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .v-expansion-panel-content .v-card .v-card-text .font-weight-bold {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .v-expansion-panel-content .v-card .v-card-text .text-caption {
+  color: var(--text-secondary) !important;
+}
+
+/* Margin bottom cards */
+[data-theme="dark"] .mb-2.feature-card,
+[data-theme="dark"] .mb-2.about-section-card {
+  background-color: var(--background-tertiary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* All feature-related icons - keeping dynamic colors */
+
+/* Grid layout within feature sections */
+[data-theme="dark"] .v-row .v-col .v-card[outlined] {
+  background-color: var(--background-tertiary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 960px) {
+  .about-timeline .v-timeline-item__opposite {
+    display: none;
+  }
+  
+  .tech-chips {
+    text-align: center;
+  }
+}
+
+/* Application Layers Equal Height */
+.application-layers-row .v-col > div {
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+}
+
+.application-layers-row .v-col > div .v-icon {
+  flex-shrink: 0;
+}
+
+.application-layers-row .v-col > div h4 {
+  flex-shrink: 0;
+  margin-bottom: 8px;
+}
+
+.application-layers-row .v-col > div p {
+  flex: 1;
+  margin-bottom: 0;
+} 

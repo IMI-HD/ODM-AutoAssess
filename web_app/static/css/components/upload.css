@@ -1,0 +1,77 @@
+/* =============== UPLOAD-BEREICH =============== */
+.file-upload-area, .file-drop-area {
+  border: 2px dashed var(--upload-border);
+  border-radius: 8px;
+  padding: 30px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.file-upload-area:hover, 
+.file-upload-area.highlight,
+.file-drop-area:hover, 
+.file-drop-area.active {
+  border-color: var(--info-color);
+  background-color: var(--upload-hover-bg);
+}
+
+.file-upload-area.highlight {
+  transform: scale(1.02);
+}
+
+.upload-icon {
+  color: var(--info-color);
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.selected-file {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 4px;
+  background-color: rgba(0, 0, 0, 0.05);
+  color: var(--text-primary);
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.selected-file .file-icon {
+  margin-right: 12px;
+  color: var(--primary-color);
+}
+
+.selected-file .file-name {
+  flex-grow: 1;
+  text-align: left;
+  font-weight: 500;
+}
+
+.selected-file .remove-file {
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.selected-file .remove-file:hover {
+  opacity: 1;
+}
+
+/* Upload-Nachrichten */
+.upload-error {
+  color: var(--error-color);
+  margin-top: 10px;
+  font-size: 0.875rem;
+}
+
+.upload-success {
+  color: var(--success-color);
+  margin-top: 10px;
+  font-size: 0.875rem;
+} 

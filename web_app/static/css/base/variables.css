@@ -1,0 +1,60 @@
+/* =============== THEME VARIABLEN =============== */
+/* Light Mode (Default) - Updated to match Start Page palette */
+:root {
+  --background-primary: #f8fafc;
+  --background-secondary: #f1f5f9;
+  --background-tertiary: #e2e8f0;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --border-color: rgba(79, 70, 229, 0.2);
+  --card-shadow: 0 4px 20px rgba(79, 70, 229, 0.08);
+  --highlight-bg: rgba(79, 70, 229, 0.05);
+  --upload-border: rgba(79, 70, 229, 0.3);
+  --upload-hover-bg: rgba(79, 70, 229, 0.1);
+  
+  /* Start Page Color Palette */
+  --primary-color: #4f46e5;
+  --primary-rgb: 79, 70, 229;
+  --primary-hover: rgba(79, 70, 229, 0.1);
+  --secondary-color: #7c3aed;
+  --secondary-rgb: 124, 58, 237;
+  --accent-color: #ec4899;
+  --accent-rgb: 236, 72, 153;
+  --success-color: #059669;
+  --error-color: #dc2626;
+  --warning-color: #fbbf24;
+  --info-color: #06d6a0;
+  
+  /* Gradient Variables */
+  --gradient-primary: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #ec4899 100%);
+  --gradient-secondary: linear-gradient(45deg, #f472b6, #06d6a0);
+  --gradient-background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+  --gradient-card: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+}
+
+/* Dark Mode - Updated to complement Start Page palette */
+[data-theme="dark"] {
+  --background-primary: #0f172a;
+  --background-secondary: #1e293b;
+  --background-tertiary: #334155;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --border-color: rgba(124, 58, 237, 0.3);
+  --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --highlight-bg: rgba(124, 58, 237, 0.1);
+  --upload-border: rgba(124, 58, 237, 0.5);
+  --upload-hover-bg: rgba(124, 58, 237, 0.15);
+  
+  /* Dark Mode Colors */
+  --primary-color: #6366f1;
+  --primary-rgb: 99, 102, 241;
+  --primary-hover: rgba(99, 102, 241, 0.15);
+  --secondary-color: #8b5cf6;
+  --accent-color: #f472b6;
+  
+  /* Dark Mode Gradients */
+  --gradient-primary: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #f472b6 100%);
+  --gradient-secondary: linear-gradient(45deg, #f472b6, #06d6a0);
+  --gradient-background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
+  --gradient-card: linear-gradient(145deg, #334155 0%, #1e293b 100%);
+} 

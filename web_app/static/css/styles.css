@@ -1,0 +1,142 @@
+/* =============== MAIN STYLESHEET =============== */
+/* Diese Datei importiert alle modularen CSS-Dateien */
+
+/* Base Styles - Grundlegende Einstellungen */
+@import url('./base/variables.css');
+@import url('./base/reset.css');
+@import url('./base/layout.css');
+
+/* Components - Wiederverwendbare Komponenten */
+@import url('./components/buttons.css');
+@import url('./components/cards.css');
+@import url('./components/upload.css');
+@import url('./components/modern-upload.css');
+@import url('./components/tables.css');
+@import url('./components/forms.css');
+
+/* Features - Spezifische Funktionalitäten */
+@import url('./features/svg-viewer.css');
+@import url('./features/dialogs.css');
+@import url('./features/test-cases.css');
+@import url('./features/logs.css');
+@import url('./features/expressions.css');
+
+/* Pages - Seitenspezifische Styles */
+@import url('./pages/home.css');
+@import url('./pages/documentation.css');
+@import url('./pages/about.css');
+
+/* Utilities - Hilfsstile */
+@import url('./utilities/animations.css');
+@import url('./utilities/responsive.css');
+
+/* =============== LEGACY STYLES =============== */
+/* Styles, die noch nicht in separate Dateien aufgeteilt wurden */
+
+/* Vuetify List Item Hover - falls nicht in reset.css */
+.v-list-item:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Selected Answer Styles */
+.selected-answer {
+  background-color: rgba(76, 175, 80, 0.1);
+}
+
+.v-list-item.selected-answer:hover {
+  background-color: rgba(76, 175, 80, 0.2);
+}
+
+.selected-option {
+  background-color: rgba(25, 118, 210, 0.1) !important;
+  border-left: 4px solid #1976d2 !important;
+}
+
+/* JSON Content - falls nicht in components/forms.css */
+.json-content {
+  background-color: #f5f5f5;
+  padding: 10px;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+[data-theme="dark"] .json-content {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* Highlighted Row */
+.highlighted-row {
+  background-color: rgba(33, 150, 243, 0.2) !important;
+  transition: background-color 0.5s ease;
+}
+
+[data-theme="dark"] .highlighted-row {
+  background-color: rgba(33, 150, 243, 0.3) !important;
+}
+
+/* Language Selector - falls nicht in components/forms.css */
+.language-selector {
+  min-width: 120px;
+  max-width: 200px;
+}
+
+.v-select.language-selector.v-input--dense .v-input__control {
+  min-height: 36px;
+}
+
+/* OID Highlight - falls nicht in features/expressions.css */
+.oid-highlight {
+  border-bottom: 1px dotted #007bff;
+  cursor: help;
+}
+
+/* Expression Text Overrides - falls nicht in features/expressions.css */
+.expression-text {
+  line-height: 1.6;
+  max-width: 400px;
+  white-space: normal;
+  word-break: break-all;
+}
+
+.expression-operators .v-btn.expression-operator-btn {
+  margin-bottom: 4px;
+  text-transform: none;
+}
+
+/* Dialog Textarea - falls nicht in features/dialogs.css */
+.v-dialog .v-textarea textarea {
+  color: inherit;
+}
+
+/* Formula Builder Styles */
+.formula-builder {
+  max-height: calc(90vh - 200px);
+  overflow-y: auto;
+}
+
+.formula-preview {
+  background-color: #f5f5f5;
+  border: 1px solid #e0e0e0;
+}
+
+/* Dark mode for formula preview */
+[data-theme="dark"] .formula-preview {
+  background-color: var(--background-tertiary) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .formula-preview .v-textarea textarea {
+  color: var(--text-primary) !important;
+}
+
+.v-expansion-panel-header__icon {
+  order: -1;
+  margin-right: 8px;
+}

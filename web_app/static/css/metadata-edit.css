@@ -1,0 +1,21 @@
+ 
+/* Dialog interaction improvements */
+.v-dialog__content {
+  cursor: default;
+}
+
+/* Ensure dialog can be properly focused */
+.v-dialog {
+  outline: none;
+}
+
+/* Improve dialog backdrop interaction */
+.v-overlay {
+  cursor: default;
+}
+
+/* Fix for dialog close button positioning */
+.v-dialog .v-card .modern-header-section .v-btn {
+  position: relative;
+  z-index: 10;
+}

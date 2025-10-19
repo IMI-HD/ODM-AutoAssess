@@ -1,0 +1,102 @@
+/* =============== LAYOUT-ELEMENTE =============== */
+.section-header {
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border-radius: 4px 4px 0 0;
+  background-color: var(--background-tertiary);
+  color: var(--text-primary);
+  border-left: none;
+  font-size: 18px;
+}
+
+.section-header .v-card-title {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.nav-active {
+  background-color: var(--primary-color) !important;
+  color: white !important;
+}
+
+/* App Layout */
+.app-sidebar, .dark-sidebar, .light-sidebar {
+  background-color: var(--background-secondary) !important;
+  color: var(--text-primary) !important;
+}
+
+.app-content, .dark-content, .light-content {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.app-header, .dark-header, .light-header {
+  background-color: var(--background-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Neue Stilklasse für Hauptseitenüberschriften */
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  padding: 16px 24px;
+  margin-bottom: 24px;
+  background-color: var(--background-tertiary);
+  color: var(--primary-color);
+  border-left: 4px solid var(--primary-color);
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+}
+
+.page-title .v-icon {
+  margin-right: 12px;
+  color: var(--primary-color) !important;
+}
+
+/* =============== COMPREHENSIVE DARK MODE FIXES =============== */
+/* Global text color fixes for dark mode */
+[data-theme="dark"] p,
+[data-theme="dark"] span,
+[data-theme="dark"] div:not(.v-card):not(.v-btn):not(.v-chip) {
+  color: var(--text-primary) !important;
+}
+
+/* Vuetify typography classes in dark mode */
+[data-theme="dark"] .text-h1,
+[data-theme="dark"] .text-h2,
+[data-theme="dark"] .text-h3,
+[data-theme="dark"] .text-h4,
+[data-theme="dark"] .text-h5,
+[data-theme="dark"] .text-h6 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .text-subtitle-1,
+[data-theme="dark"] .text-subtitle-2,
+[data-theme="dark"] .text-body-1,
+[data-theme="dark"] .text-body-2,
+[data-theme="dark"] .text-button,
+[data-theme="dark"] .text-caption,
+[data-theme="dark"] .text-overline {
+  color: var(--text-secondary) !important;
+}
+
+/* Strong and bold text in dark mode */
+[data-theme="dark"] strong,
+[data-theme="dark"] .font-weight-bold,
+[data-theme="dark"] .font-weight-medium {
+  color: var(--text-primary) !important;
+}
+
+/* Page content container */
+[data-theme="dark"] .page-content {
+  color: var(--text-primary) !important;
+}
+
+/* General card content */
+[data-theme="dark"] .v-card-text p,
+[data-theme="dark"] .v-card-text span,
+[data-theme="dark"] .v-card-text div {
+  color: inherit !important;
+} 

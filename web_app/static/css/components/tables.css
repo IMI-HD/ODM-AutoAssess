@@ -1,0 +1,96 @@
+/* =============== TABELLEN =============== */
+.info-table th {
+  text-align: left;
+  width: 200px;
+  padding: 12px 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.info-table td {
+  padding: 12px 16px;
+  color: var(--text-primary);
+}
+
+.info-table tr {
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* =============== TEST CASES =============== */
+/* Verstärkte Selektoren für Test Cases */
+.v-card__text div[v-html] table,
+.v-card__text div[v-html] thead,
+.v-card__text div[v-html] tbody,
+.v-card__text div[v-html] tr,
+.v-card__text div[v-html] th,
+.v-card__text div[v-html] td,
+.v-card__text table,
+.v-card__text thead,
+.v-card__text tbody,
+.v-card__text tr,
+.v-card__text th,
+.v-card__text td {
+  background-color: var(--background-primary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Hover-Effekt für Tabellen-Zeilen */
+.v-card__text div[v-html] tr:hover,
+.v-card__text tr:hover {
+  background-color: var(--highlight-bg) !important;
+}
+
+/* Tabellen-Header */
+.v-card__text div[v-html] th,
+.v-card__text th {
+  background-color: var(--background-tertiary) !important;
+  color: var(--text-primary) !important;
+  font-weight: 500 !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1 !important;
+  padding: 12px 16px !important;
+  text-align: left !important;
+}
+
+/* Tabellen-Zellen */
+.v-card__text div[v-html] td,
+.v-card__text td {
+  padding: 10px 16px !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+/* Spezielle Anpassungen für Testfalltabellen im Dark Mode */
+[data-theme="dark"] .test-cases-content table {
+  background-color: var(--background-tertiary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .test-cases-content th {
+  background-color: #333 !important;
+  color: white !important;
+}
+
+[data-theme="dark"] .test-cases-content td {
+  background-color: #262626 !important;
+  color: white !important;
+}
+
+[data-theme="dark"] .test-cases-content tr:nth-child(even) td {
+  background-color: #2d2d2d !important;
+}
+
+[data-theme="dark"] .test-cases-content tr:hover td {
+  background-color: #3a3a3a !important;
+}
+
+.highlighted-row {
+  background-color: rgba(33, 150, 243, 0.2) !important;
+  transition: background-color 0.5s ease;
+}
+
+[data-theme="dark"] .highlighted-row {
+  background-color: rgba(33, 150, 243, 0.3) !important;
+} 
