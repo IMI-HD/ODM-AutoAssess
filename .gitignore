@@ -107,6 +107,26 @@ chromedriver.log
 selenium-debug.log
 geckodriver.log
 
+# Large binary files (Chrome binaries)
+config/chrome/*.dll
+config/chrome/*.exe
+config/chrome/*.pak
+config/chrome/*.bin
+config/chrome/*.so
+config/chrome/*.dylib
+config/chrome/vk_swiftshader.dll
+config/chrome/libEGL.dll
+config/chrome/libGLESv2.dll
+config/chrome/chrome_proxy.exe
+config/chrome/chrome_pwa_launcher.exe
+config/chrome/chrome_wer.dll
+config/chrome/dxcompiler.dll
+config/chrome/dxil.dll
+config/chrome/elevation_service.exe
+config/chrome/notification_helper.exe
+config/chrome/setup.exe
+config/chrome/vulkan-1.dll
+
 # Temporary files
 *.tmp
 *.temp
