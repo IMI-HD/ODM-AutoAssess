@@ -1,0 +1,1892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete ODM Documentation</title>
+    <style>
+        body {
+            width: 100vw;
+            margin: 0;
+            padding: 0;
+        }
+        table {
+            max-width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+            font-size: 1em;
+        }
+        th {
+            font-weight: bold;
+        }
+        tr {
+            line-height: 1.5;
+        }
+        .table-title {
+            font-size: medium;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+                
+                <h2 class="table-title">ODM Information</h2>
+                <table>
+                    <tr>
+                        <th>Attribute</th>
+                        <th>Value</th>
+                    </tr>
+                    <tr><td>Description</td><td>None</td></tr><tr><td>FileOID</td><td>Beispielprojekt</td></tr><tr><td>CreationDateTime</td><td>2024-01-11T09:52:15.670Z</td></tr><tr><td>ODMVersion</td><td>1.3.2</td></tr><tr><td>MetaDataVersionOID</td><td>MDV.1</td></tr>
+                </table>
+                
+                <h2 class="table-title">Study Events</h2>
+                <table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>OID</th>
+            <th>Name</th>
+            <th>Repeating</th>
+            <th>Type</th>
+            <th>Forms</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>SE.1</td>
+            <td>Baseline (T0)</td>
+            <td>No</td>
+            <td>Common</td>
+            <td>[{&#x27;FormOID&#x27;: &#x27;F.1&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;FormOID&#x27;: &#x27;F.2&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>SE.2</td>
+            <td>Follow-up (T1)</td>
+            <td>No</td>
+            <td>Common</td>
+            <td>[{&#x27;FormOID&#x27;: &#x27;F.3&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;FormOID&#x27;: &#x27;F.4&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>SE.3</td>
+            <td>Follow-up (T2)</td>
+            <td>Yes</td>
+            <td>Common</td>
+            <td>[{&#x27;FormOID&#x27;: &#x27;F.5&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+        </tr>
+    </tbody>
+</table>
+
+            <h2 class="table-title">Forms</h2>
+            <table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>OID</th>
+            <th>Name</th>
+            <th>Repeating</th>
+            <th>Item Group Refs</th>
+            <th>Aliases</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>F.1</td>
+            <td>Basis data</td>
+            <td>No</td>
+            <td>[{&#x27;ItemGroupOID&#x27;: &#x27;IG.1&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;ItemGroupOID&#x27;: &#x27;IG.2&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>F.2</td>
+            <td>Medical history</td>
+            <td>No</td>
+            <td>[{&#x27;ItemGroupOID&#x27;: &#x27;IG.3&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;ItemGroupOID&#x27;: &#x27;IG.4&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>F.3</td>
+            <td>Subsequent data</td>
+            <td>No</td>
+            <td>[{&#x27;ItemGroupOID&#x27;: &#x27;IG.5&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>F.4</td>
+            <td>WHO-5</td>
+            <td>No</td>
+            <td>[{&#x27;ItemGroupOID&#x27;: &#x27;IG.9&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;ItemGroupOID&#x27;: &#x27;WHO.Q&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;ItemGroupOID&#x27;: &#x27;IG.7&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>F.5</td>
+            <td>Placeholder</td>
+            <td>No</td>
+            <td>[{&#x27;ItemGroupOID&#x27;: &#x27;IG.8&#x27;, &#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+            <td>[]</td>
+        </tr>
+    </tbody>
+</table>
+
+            <h2 class="table-title">Item Group Definitions</h2>
+            <table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>OID</th>
+            <th>Name</th>
+            <th>Repeating</th>
+            <th>Comment</th>
+            <th>Description</th>
+            <th>Forms OID</th>
+            <th>Item Refs</th>
+            <th>Aliases</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>IG.1</td>
+            <td>PersonalItems</td>
+            <td>No</td>
+            <td>Personal questions</td>
+            <td>-</td>
+            <td>F.1</td>
+            <td>[{&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;Age&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;Gender&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;Weight&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;Height&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;BMI&#x27;, &#x27;MethodOID&#x27;: &#x27;M.1&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;Pregnant&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: &#x27;C.2&#x27;}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;WeeksPregnant&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: &#x27;C.5&#x27;}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>IG.2</td>
+            <td>DemographicItems</td>
+            <td>No</td>
+            <td>Demographic questions</td>
+            <td>-</td>
+            <td>F.1</td>
+            <td>[{&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;CountryOfBirth&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.6&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: &#x27;C.1&#x27;}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.1&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.16&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>IG.3</td>
+            <td>CardiovascularItems</td>
+            <td>No</td>
+            <td>Cardiovascular</td>
+            <td>-</td>
+            <td>F.2</td>
+            <td>[{&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;Yes&#x27;, &#x27;ItemOID&#x27;: &#x27;CardiovascularDiseases&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.8&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: &#x27;C.3&#x27;}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.9&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: &#x27;C.3&#x27;}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>IG.4</td>
+            <td>TumorItems</td>
+            <td>No</td>
+            <td>Malignant neoplasms</td>
+            <td>-</td>
+            <td>F.2</td>
+            <td>[{&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;TumorDiseases&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.10&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: &#x27;C.4&#x27;}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.11&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: &#x27;C.4&#x27;}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>IG.5</td>
+            <td>ReaonsOfVisitItems</td>
+            <td>No</td>
+            <td>Reason of visit</td>
+            <td>-</td>
+            <td>F.3</td>
+            <td>[{&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;SideEffect&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.12&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: &#x27;C.6&#x27;}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;SymptomsChanged&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.5&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: &#x27;C.7&#x27;}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>IG.9</td>
+            <td>WHO-5 Introduction</td>
+            <td>No</td>
+            <td>*WHO-5 Well-Being Index*<br><br>*After all questions have been answered, the result will be displayed below.*</td>
+            <td>-</td>
+            <td>F.4</td>
+            <td>[]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>WHO.Q</td>
+            <td>WHO-5 ItemGroup</td>
+            <td>No</td>
+            <td>Over the last two weeks ...</td>
+            <td>-</td>
+            <td>F.4</td>
+            <td>[{&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;WHO.1&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;WHO.2&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;WHO.3&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;WHO.4&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}, {&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;WHO.5&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>IG.7</td>
+            <td>IG.7</td>
+            <td>No</td>
+            <td>WHO-5 Well-Being Index</td>
+            <td>-</td>
+            <td>F.4</td>
+            <td>[{&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.2&#x27;, &#x27;MethodOID&#x27;: &#x27;M.2&#x27;, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>IG.8</td>
+            <td>PlaceholderIG</td>
+            <td>No</td>
+            <td>Item group to be named ...</td>
+            <td>-</td>
+            <td>F.5</td>
+            <td>[{&#x27;OrderNumber&#x27;: None, &#x27;Mandatory&#x27;: &#x27;No&#x27;, &#x27;ItemOID&#x27;: &#x27;I.17&#x27;, &#x27;MethodOID&#x27;: None, &#x27;CollectionExceptionConditionOID&#x27;: None}]</td>
+            <td>[]</td>
+        </tr>
+    </tbody>
+</table>
+
+            <h2 class="table-title">Item Definitions</h2>
+            <table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>OID</th>
+            <th>Name</th>
+            <th>DataType</th>
+            <th>Question</th>
+            <th>Measurement Unit Ref</th>
+            <th>Range Checks</th>
+            <th>Forms OID</th>
+            <th>Group OID</th>
+            <th>Mandatory</th>
+            <th>Code List Ref</th>
+            <th>Method OID</th>
+            <th>Item Condition OID</th>
+            <th>Group Condition OID</th>
+            <th>Form Condition OID</th>
+            <th>Aliases</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Age</td>
+            <td>Age</td>
+            <td>integer</td>
+            <td>What is your age?</td>
+            <td>MU.4</td>
+            <td>[{&#x27;Comparator&#x27;: &#x27;GE&#x27;, &#x27;SoftHard&#x27;: &#x27;Hard&#x27;, &#x27;CheckValue&#x27;: &#x27;18&#x27;, &#x27;ErrorMessage&#x27;: &#x27;-&#x27;}, {&#x27;Comparator&#x27;: &#x27;LT&#x27;, &#x27;SoftHard&#x27;: &#x27;Hard&#x27;, &#x27;CheckValue&#x27;: &#x27;120&#x27;, &#x27;ErrorMessage&#x27;: &#x27;-&#x27;}]</td>
+            <td>F.1</td>
+            <td>IG.1</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Gender</td>
+            <td>Gender</td>
+            <td>text</td>
+            <td>What is your gender?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.1</td>
+            <td>IG.1</td>
+            <td>No</td>
+            <td>CL.1</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Weight</td>
+            <td>Weight</td>
+            <td>float</td>
+            <td>What is your weight?</td>
+            <td>MU.1</td>
+            <td>[{&#x27;Comparator&#x27;: &#x27;GE&#x27;, &#x27;SoftHard&#x27;: &#x27;Hard&#x27;, &#x27;CheckValue&#x27;: &#x27;40&#x27;, &#x27;ErrorMessage&#x27;: &#x27;-&#x27;}, {&#x27;Comparator&#x27;: &#x27;LE&#x27;, &#x27;SoftHard&#x27;: &#x27;Hard&#x27;, &#x27;CheckValue&#x27;: &#x27;160&#x27;, &#x27;ErrorMessage&#x27;: &#x27;-&#x27;}]</td>
+            <td>F.1</td>
+            <td>IG.1</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Height</td>
+            <td>Height</td>
+            <td>float</td>
+            <td>What is your height?</td>
+            <td>MU.2</td>
+            <td>[{&#x27;Comparator&#x27;: &#x27;GT&#x27;, &#x27;SoftHard&#x27;: &#x27;Hard&#x27;, &#x27;CheckValue&#x27;: &#x27;1&#x27;, &#x27;ErrorMessage&#x27;: &#x27;-&#x27;}, {&#x27;Comparator&#x27;: &#x27;LT&#x27;, &#x27;SoftHard&#x27;: &#x27;Hard&#x27;, &#x27;CheckValue&#x27;: &#x27;3&#x27;, &#x27;ErrorMessage&#x27;: &#x27;-&#x27;}]</td>
+            <td>F.1</td>
+            <td>IG.1</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>BMI</td>
+            <td>BMI</td>
+            <td>float</td>
+            <td>BMI</td>
+            <td>MU.5</td>
+            <td>-</td>
+            <td>F.1</td>
+            <td>IG.1</td>
+            <td>No</td>
+            <td>None</td>
+            <td>M.1</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Pregnant</td>
+            <td>Pregnant</td>
+            <td>boolean</td>
+            <td>Are you currently pregnant?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.1</td>
+            <td>IG.1</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.2</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>WeeksPregnant</td>
+            <td>WeeksPregnant</td>
+            <td>integer</td>
+            <td>For how long are you pregnant now?</td>
+            <td>MU.3</td>
+            <td>[{&#x27;Comparator&#x27;: &#x27;GE&#x27;, &#x27;SoftHard&#x27;: &#x27;Hard&#x27;, &#x27;CheckValue&#x27;: &#x27;1&#x27;, &#x27;ErrorMessage&#x27;: &#x27;-&#x27;}, {&#x27;Comparator&#x27;: &#x27;LE&#x27;, &#x27;SoftHard&#x27;: &#x27;Hard&#x27;, &#x27;CheckValue&#x27;: &#x27;40&#x27;, &#x27;ErrorMessage&#x27;: &#x27;-&#x27;}]</td>
+            <td>F.1</td>
+            <td>IG.1</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.5</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>CountryOfBirth</td>
+            <td>CountryOfBirth</td>
+            <td>text</td>
+            <td>What is your country of birth?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.1</td>
+            <td>IG.2</td>
+            <td>No</td>
+            <td>CL.2</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>I.6</td>
+            <td>CountryOfBirthOther</td>
+            <td>text</td>
+            <td>Please enter your country of birth</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.1</td>
+            <td>IG.2</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.1</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>I.1</td>
+            <td>SchoolQualification</td>
+            <td>text</td>
+            <td>What is your highest school or university education?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.1</td>
+            <td>IG.2</td>
+            <td>No</td>
+            <td>CL.4</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>11</td>
+            <td>I.16</td>
+            <td>Graduation</td>
+            <td>date</td>
+            <td>When did you graduate from school?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.1</td>
+            <td>IG.2</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>12</td>
+            <td>CardiovascularDiseases</td>
+            <td>CardiovascularDiseases</td>
+            <td>boolean</td>
+            <td>Have you had _cardiovascular diseases_ in the past?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.2</td>
+            <td>IG.3</td>
+            <td>Yes</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>13</td>
+            <td>I.8</td>
+            <td>HeartAttackStents</td>
+            <td>boolean</td>
+            <td>... yes, I had a heart attack or I am having stents.</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.2</td>
+            <td>IG.3</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>14</td>
+            <td>I.9</td>
+            <td>Stroke</td>
+            <td>boolean</td>
+            <td>... yes, I had a stroke.</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.2</td>
+            <td>IG.3</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>15</td>
+            <td>TumorDiseases</td>
+            <td>TumorDiseases</td>
+            <td>boolean</td>
+            <td>Have you had a _tumor or cancerous disease_?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.2</td>
+            <td>IG.4</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>16</td>
+            <td>I.10</td>
+            <td>BreastCancer</td>
+            <td>boolean</td>
+            <td>... yes, I had breast cancer.</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.2</td>
+            <td>IG.4</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.4</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>17</td>
+            <td>I.11</td>
+            <td>SkinCancer</td>
+            <td>boolean</td>
+            <td>... yes, I had skin cancer.</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.2</td>
+            <td>IG.4</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.4</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>18</td>
+            <td>SideEffect</td>
+            <td>SideEffect</td>
+            <td>boolean</td>
+            <td>A side effect occured</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.3</td>
+            <td>IG.5</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>19</td>
+            <td>I.12</td>
+            <td>WhichSideEffect</td>
+            <td>text</td>
+            <td>Which side effect occured?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.3</td>
+            <td>IG.5</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.6</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>20</td>
+            <td>SymptomsChanged</td>
+            <td>SymptomsChanged</td>
+            <td>boolean</td>
+            <td>The symptom changed</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.3</td>
+            <td>IG.5</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>21</td>
+            <td>I.5</td>
+            <td>WhichSymptomChanges</td>
+            <td>text</td>
+            <td>How did the symptoms change?</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.3</td>
+            <td>IG.5</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.7</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>22</td>
+            <td>WHO.1</td>
+            <td>WHO.1</td>
+            <td>integer</td>
+            <td>I have felt cheerful and in good spirits</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.4</td>
+            <td>WHO.Q</td>
+            <td>No</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>23</td>
+            <td>WHO.2</td>
+            <td>WHO.2</td>
+            <td>integer</td>
+            <td>I have felt calm and relaxed</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.4</td>
+            <td>WHO.Q</td>
+            <td>No</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>24</td>
+            <td>WHO.3</td>
+            <td>WHO.3</td>
+            <td>integer</td>
+            <td>I have felt active and vigorous</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.4</td>
+            <td>WHO.Q</td>
+            <td>No</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>25</td>
+            <td>WHO.4</td>
+            <td>WHO.4</td>
+            <td>integer</td>
+            <td>I woke up feeling fresh and rested</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.4</td>
+            <td>WHO.Q</td>
+            <td>No</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>26</td>
+            <td>WHO.5</td>
+            <td>WHO.5</td>
+            <td>integer</td>
+            <td>My daily life has been filled with things that interest me</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.4</td>
+            <td>WHO.Q</td>
+            <td>No</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>27</td>
+            <td>I.2</td>
+            <td>WHO-5 Score</td>
+            <td>integer</td>
+            <td>Calculated Index (0 – 100)</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.4</td>
+            <td>IG.7</td>
+            <td>No</td>
+            <td>None</td>
+            <td>M.2</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+        <tr>
+            <td>28</td>
+            <td>I.17</td>
+            <td>Example</td>
+            <td>text</td>
+            <td>This is an examplary item</td>
+            <td>-</td>
+            <td>-</td>
+            <td>F.5</td>
+            <td>IG.8</td>
+            <td>No</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>[]</td>
+        </tr>
+    </tbody>
+</table>
+
+            <h2 class="table-title">Code Lists (Choices)</h2>
+            <table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>OID</th>
+            <th>Name</th>
+            <th>DataType</th>
+            <th>Code List Items</th>
+            <th>In Use Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>CL.1</td>
+            <td>CL.1</td>
+            <td>text</td>
+            <td>[{&#x27;CodedValue&#x27;: &#x27;Female&#x27;, &#x27;Decode&#x27;: &#x27;Female&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Male&#x27;, &#x27;Decode&#x27;: &#x27;Male&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Other&#x27;, &#x27;Decode&#x27;: &#x27;Other&#x27;}]</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>CL.2</td>
+            <td>CL.2</td>
+            <td>text</td>
+            <td>[{&#x27;CodedValue&#x27;: &#x27;France&#x27;, &#x27;Decode&#x27;: &#x27;France&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Germany&#x27;, &#x27;Decode&#x27;: &#x27;Germany&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Greece&#x27;, &#x27;Decode&#x27;: &#x27;Greece&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Italy&#x27;, &#x27;Decode&#x27;: &#x27;Italy&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Portugal&#x27;, &#x27;Decode&#x27;: &#x27;Portugal&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Russia&#x27;, &#x27;Decode&#x27;: &#x27;Russia&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Sweden&#x27;, &#x27;Decode&#x27;: &#x27;Sweden&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Spain&#x27;, &#x27;Decode&#x27;: &#x27;Spain&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Turkey&#x27;, &#x27;Decode&#x27;: &#x27;Turkey&#x27;}, {&#x27;CodedValue&#x27;: &#x27;Other&#x27;, &#x27;Decode&#x27;: &#x27;Other&#x27;}]</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>CL.4</td>
+            <td>CL.4</td>
+            <td>text</td>
+            <td>[{&#x27;CodedValue&#x27;: &#x27;1&#x27;, &#x27;Decode&#x27;: &#x27;Middle school&#x27;}, {&#x27;CodedValue&#x27;: &#x27;2&#x27;, &#x27;Decode&#x27;: &#x27;High school&#x27;}, {&#x27;CodedValue&#x27;: &#x27;3&#x27;, &#x27;Decode&#x27;: &#x27;University (Bachelor)&#x27;}, {&#x27;CodedValue&#x27;: &#x27;4&#x27;, &#x27;Decode&#x27;: &#x27;University (Master)&#x27;}, {&#x27;CodedValue&#x27;: &#x27;5&#x27;, &#x27;Decode&#x27;: &#x27;Ph.D.&#x27;}]</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>CL.3</td>
+            <td>WHO-5 CodeList</td>
+            <td>integer</td>
+            <td>[{&#x27;CodedValue&#x27;: &#x27;5&#x27;, &#x27;Decode&#x27;: &#x27;All of the time&#x27;}, {&#x27;CodedValue&#x27;: &#x27;4&#x27;, &#x27;Decode&#x27;: &#x27;Most of the time&#x27;}, {&#x27;CodedValue&#x27;: &#x27;3&#x27;, &#x27;Decode&#x27;: &#x27;More than half of the time&#x27;}, {&#x27;CodedValue&#x27;: &#x27;2&#x27;, &#x27;Decode&#x27;: &#x27;Less than half of the time&#x27;}, {&#x27;CodedValue&#x27;: &#x27;1&#x27;, &#x27;Decode&#x27;: &#x27;Some of the time&#x27;}, {&#x27;CodedValue&#x27;: &#x27;0&#x27;, &#x27;Decode&#x27;: &#x27;At no time&#x27;}]</td>
+            <td>Used</td>
+        </tr>
+    </tbody>
+</table>
+
+            <h2 class="table-title">Condition Definitions</h2>
+            <table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>OID</th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Formal Expression</th>
+            <th>In Use Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>C.1</td>
+            <td>CountryOfBirthNotOther</td>
+            <td>CountryOfBirthNotOther</td>
+            <td>!(CountryOfBirth == &quot;Other&quot;)</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>C.2</td>
+            <td>GenderNotFemale</td>
+            <td>GenderNotFemale</td>
+            <td>!(Gender == &quot;Female&quot;)</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>C.3</td>
+            <td>CardiovascularDiseasesNotYes</td>
+            <td>CardiovascularDiseasesNotYes</td>
+            <td>!(CardiovascularDiseases == &quot;1&quot;)</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>C.4</td>
+            <td>TumorDiseasesNotYes</td>
+            <td>TumorDiseasesNotYes</td>
+            <td>!(TumorDiseases == &quot;1&quot;)</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>C.5</td>
+            <td>PregnantNotYes</td>
+            <td>PregnantNotYes</td>
+            <td>!(Pregnant == &quot;1&quot;)</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>C.6</td>
+            <td>SideEffectNotYes</td>
+            <td>SideEffectNotYes</td>
+            <td>!(SideEffect == &quot;1&quot;)</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>C.7</td>
+            <td>SymptomsChangedNotYes</td>
+            <td>SymptomsChangedNotYes</td>
+            <td>!(SymptomsChanged == &quot;1&quot;)</td>
+            <td>Used</td>
+        </tr>
+    </tbody>
+</table>
+
+            <h2 class="table-title">Method Definitions</h2>
+            <table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>OID</th>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Formal Expression</th>
+            <th>In Use Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>M.1</td>
+            <td>M.1</td>
+            <td>Computation</td>
+            <td>M.1</td>
+            <td>Weight / Height ^ 2</td>
+            <td>Used</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>M.2</td>
+            <td>M.2</td>
+            <td>Computation</td>
+            <td>M.1</td>
+            <td>(WHO.Q-WHO.1 + WHO.Q-WHO.2 + WHO.Q-WHO.3 + WHO.Q-WHO.4 + WHO.Q-WHO.5) * 4</td>
+            <td>Used</td>
+        </tr>
+    </tbody>
+</table>
+
+            <h2 class="table-title">Measurement Units</h2>
+            <table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>OID</th>
+            <th>Name</th>
+            <th>Symbols</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>MU.1</td>
+            <td>kg</td>
+            <td>[{&#x27;Language&#x27;: &#x27;en&#x27;, &#x27;Text&#x27;: &#x27;kg&#x27;}, {&#x27;Language&#x27;: &#x27;de&#x27;, &#x27;Text&#x27;: &#x27;kg&#x27;}]</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>MU.2</td>
+            <td>m</td>
+            <td>[{&#x27;Language&#x27;: &#x27;en&#x27;, &#x27;Text&#x27;: &#x27;m&#x27;}, {&#x27;Language&#x27;: &#x27;de&#x27;, &#x27;Text&#x27;: &#x27;m&#x27;}]</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>MU.3</td>
+            <td>weeks</td>
+            <td>[{&#x27;Language&#x27;: &#x27;en&#x27;, &#x27;Text&#x27;: &#x27;weeks&#x27;}, {&#x27;Language&#x27;: &#x27;de&#x27;, &#x27;Text&#x27;: &#x27;Wochen&#x27;}]</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>MU.4</td>
+            <td>years</td>
+            <td>[{&#x27;Language&#x27;: &#x27;en&#x27;, &#x27;Text&#x27;: &#x27;years&#x27;}, {&#x27;Language&#x27;: &#x27;de&#x27;, &#x27;Text&#x27;: &#x27;Jahre&#x27;}]</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>MU.5</td>
+            <td>MU.5</td>
+            <td>[{&#x27;Language&#x27;: &#x27;en&#x27;, &#x27;Text&#x27;: &#x27;Calculated&#x27;}, {&#x27;Language&#x27;: &#x27;de&#x27;, &#x27;Text&#x27;: &#x27;Berechnet&#x27;}]</td>
+        </tr>
+    </tbody>
+</table>
+
+            
+
+            <h2 class='table-title'>Test Case 1</h2><table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>Item Root OID</th>
+            <th>Question Text</th>
+            <th>Answers Text</th>
+            <th>Data Type</th>
+            <th>Coded Value</th>
+            <th>Code List</th>
+            <th>Method OID</th>
+            <th>Item Condition OID</th>
+            <th>Group Condition OID</th>
+            <th>Form Condition OID</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>SE.1-F.1-IG.1-Age</td>
+            <td>What is your age?</td>
+            <td>55</td>
+            <td>integer</td>
+            <td>55</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>SE.1-F.1-IG.1-Gender</td>
+            <td>What is your gender?</td>
+            <td>Female</td>
+            <td>text</td>
+            <td>Female</td>
+            <td>CL.1</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>SE.1-F.1-IG.1-Weight</td>
+            <td>What is your weight?</td>
+            <td>78.5</td>
+            <td>float</td>
+            <td>78.5</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>SE.1-F.1-IG.1-Height</td>
+            <td>What is your height?</td>
+            <td>1.65</td>
+            <td>float</td>
+            <td>1.65</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>SE.1-F.1-IG.1-BMI</td>
+            <td>BMI</td>
+            <td>Insufficient calculation !..Please check your definition..!</td>
+            <td>float</td>
+            <td>Insufficient calculation !..Please check your definition..!</td>
+            <td>None</td>
+            <td>M.1</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>SE.1-F.1-IG.1-Pregnant</td>
+            <td>Are you currently pregnant?</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.2 Condition can not be calculated (!..Please check your definition..!)</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>SE.1-F.1-IG.1-WeeksPregnant</td>
+            <td>For how long are you pregnant now?</td>
+            <td>Condition can not be calculated !</td>
+            <td>integer</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.5 Condition can not be calculated (!..Please check your definition..!)</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>SE.1-F.1-IG.2-CountryOfBirth</td>
+            <td>What is your country of birth?</td>
+            <td>France</td>
+            <td>text</td>
+            <td>France</td>
+            <td>CL.2</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>SE.1-F.1-IG.2-I.6</td>
+            <td>Please enter your country of birth</td>
+            <td>Condition can not be calculated !</td>
+            <td>text</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.1 Condition can not be calculated (!..Please check your definition..!)</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>SE.1-F.1-IG.2-I.1</td>
+            <td>What is your highest school or university education?</td>
+            <td>Middle school</td>
+            <td>text</td>
+            <td>1</td>
+            <td>CL.4</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>11</td>
+            <td>SE.1-F.1-IG.2-I.16</td>
+            <td>When did you graduate from school?</td>
+            <td>2005-07-15</td>
+            <td>date</td>
+            <td>2005-07-15</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>12</td>
+            <td>SE.1-F.2-IG.3-CardiovascularDiseases</td>
+            <td>Have you had _cardiovascular diseases_ in the past?</td>
+            <td>False</td>
+            <td>boolean</td>
+            <td>0</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>13</td>
+            <td>SE.1-F.2-IG.3-I.8</td>
+            <td>... yes, I had a heart attack or I am having stents.</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.3 Condition can not be calculated (!..Please check your definition..!)</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>14</td>
+            <td>SE.1-F.2-IG.3-I.9</td>
+            <td>... yes, I had a stroke.</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.3 Condition can not be calculated (!..Please check your definition..!)</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>15</td>
+            <td>SE.1-F.2-IG.4-TumorDiseases</td>
+            <td>Have you had a _tumor or cancerous disease_?</td>
+            <td>False</td>
+            <td>boolean</td>
+            <td>0</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>16</td>
+            <td>SE.1-F.2-IG.4-I.10</td>
+            <td>... yes, I had breast cancer.</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.4 Condition can not be calculated (!..Please check your definition..!)</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>17</td>
+            <td>SE.1-F.2-IG.4-I.11</td>
+            <td>... yes, I had skin cancer.</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.4 Condition can not be calculated (!..Please check your definition..!)</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>18</td>
+            <td>SE.2-F.3-IG.5-SideEffect</td>
+            <td>A side effect occured</td>
+            <td>False</td>
+            <td>boolean</td>
+            <td>0</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>19</td>
+            <td>SE.2-F.3-IG.5-I.12</td>
+            <td>Which side effect occured?</td>
+            <td>Condition can not be calculated !</td>
+            <td>text</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.6 Condition can not be calculated (!..Please check your definition..!)</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>20</td>
+            <td>SE.2-F.3-IG.5-SymptomsChanged</td>
+            <td>The symptom changed</td>
+            <td>False</td>
+            <td>boolean</td>
+            <td>0</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>21</td>
+            <td>SE.2-F.3-IG.5-I.5</td>
+            <td>How did the symptoms change?</td>
+            <td>Condition can not be calculated !</td>
+            <td>text</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.7 Condition can not be calculated (!..Please check your definition..!)</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>22</td>
+            <td>SE.2-F.4-WHO.Q-WHO.1</td>
+            <td>I have felt cheerful and in good spirits</td>
+            <td>Most of the time</td>
+            <td>integer</td>
+            <td>4</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>23</td>
+            <td>SE.2-F.4-WHO.Q-WHO.2</td>
+            <td>I have felt calm and relaxed</td>
+            <td>More than half of the time</td>
+            <td>integer</td>
+            <td>3</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>24</td>
+            <td>SE.2-F.4-WHO.Q-WHO.3</td>
+            <td>I have felt active and vigorous</td>
+            <td>Less than half of the time</td>
+            <td>integer</td>
+            <td>2</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>25</td>
+            <td>SE.2-F.4-WHO.Q-WHO.4</td>
+            <td>I woke up feeling fresh and rested</td>
+            <td>More than half of the time</td>
+            <td>integer</td>
+            <td>3</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>26</td>
+            <td>SE.2-F.4-WHO.Q-WHO.5</td>
+            <td>My daily life has been filled with things that interest me</td>
+            <td>Most of the time</td>
+            <td>integer</td>
+            <td>4</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>27</td>
+            <td>SE.2-F.4-IG.7-I.2</td>
+            <td>Calculated Index (0 – 100)</td>
+            <td>Insufficient calculation !..Please check your definition..!</td>
+            <td>integer</td>
+            <td>Insufficient calculation !..Please check your definition..!</td>
+            <td>None</td>
+            <td>M.2</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>28</td>
+            <td>SE.3-F.5-IG.8-I.17</td>
+            <td>This is an examplary item</td>
+            <td>This is an example element with some text.</td>
+            <td>text</td>
+            <td>This is an example element with some text.</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+    </tbody>
+</table><br>
+                
+<h2 class="table-title">Condition Redefinitions</h2>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>OID</th>
+                    <th>Name</th>
+        
+                    <th>Description</th>
+                    <th>Formal Expression</th>
+                    <th>In Use Status</th>
+                </tr>
+            </thead>
+            <tbody>
+        
+                <tr>
+                    <td>1</td>
+                    <td>C.1</td>
+                    <td>CountryOfBirthNotOther</td>
+            
+                    <td>CountryOfBirthNotOther</td>
+                    <td class="editable" data-column="Formal Expression">!(CountryOfBirth == "Other")</td>
+                    <td>Used</td>
+                </tr>
+            
+                <tr>
+                    <td>2</td>
+                    <td>C.2</td>
+                    <td>GenderNotFemale</td>
+            
+                    <td>GenderNotFemale</td>
+                    <td class="editable" data-column="Formal Expression">!(Gender == "Female")</td>
+                    <td>Used</td>
+                </tr>
+            
+                <tr>
+                    <td>3</td>
+                    <td>C.3</td>
+                    <td>CardiovascularDiseasesNotYes</td>
+            
+                    <td>CardiovascularDiseasesNotYes</td>
+                    <td class="editable" data-column="Formal Expression">!(CardiovascularDiseases == "1")</td>
+                    <td>Used</td>
+                </tr>
+            
+                <tr>
+                    <td>4</td>
+                    <td>C.4</td>
+                    <td>TumorDiseasesNotYes</td>
+            
+                    <td>TumorDiseasesNotYes</td>
+                    <td class="editable" data-column="Formal Expression">!(TumorDiseases == "1")</td>
+                    <td>Used</td>
+                </tr>
+            
+                <tr>
+                    <td>5</td>
+                    <td>C.5</td>
+                    <td>PregnantNotYes</td>
+            
+                    <td>PregnantNotYes</td>
+                    <td class="editable" data-column="Formal Expression">!(Pregnant == "1")</td>
+                    <td>Used</td>
+                </tr>
+            
+                <tr>
+                    <td>6</td>
+                    <td>C.6</td>
+                    <td>SideEffectNotYes</td>
+            
+                    <td>SideEffectNotYes</td>
+                    <td class="editable" data-column="Formal Expression">!(SideEffect == "1")</td>
+                    <td>Used</td>
+                </tr>
+            
+                <tr>
+                    <td>7</td>
+                    <td>C.7</td>
+                    <td>SymptomsChangedNotYes</td>
+            
+                    <td>SymptomsChangedNotYes</td>
+                    <td class="editable" data-column="Formal Expression">!(SymptomsChanged == "1")</td>
+                    <td>Used</td>
+                </tr>
+            
+            </tbody>
+        </table>
+        
+<h2 class="table-title">Method Redefinitions</h2>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>OID</th>
+                    <th>Name</th>
+        <th>Type</th>
+                    <th>Description</th>
+                    <th>Formal Expression</th>
+                    <th>In Use Status</th>
+                </tr>
+            </thead>
+            <tbody>
+        
+                <tr>
+                    <td>1</td>
+                    <td>M.1</td>
+                    <td>M.1</td>
+            <td>Computation</td>
+                    <td>M.1</td>
+                    <td class="editable" data-column="Formal Expression">Weight / Height ^ 2</td>
+                    <td>Used</td>
+                </tr>
+            
+                <tr>
+                    <td>2</td>
+                    <td>M.2</td>
+                    <td>M.2</td>
+            <td>Computation</td>
+                    <td>M.1</td>
+                    <td class="editable" data-column="Formal Expression">(WHO.Q-WHO.1 + WHO.Q-WHO.2 + WHO.Q-WHO.3 + WHO.Q-WHO.4 + WHO.Q-WHO.5) * 4</td>
+                    <td>Used</td>
+                </tr>
+            
+            </tbody>
+        </table>
+        
+
+
+            <h2 class='table-title'>Test Case 1</h2><table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>Item Root OID</th>
+            <th>Question Text</th>
+            <th>Answers Text</th>
+            <th>Data Type</th>
+            <th>Coded Value</th>
+            <th>Code List</th>
+            <th>Method OID</th>
+            <th>Item Condition OID</th>
+            <th>Group Condition OID</th>
+            <th>Form Condition OID</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>SE.1-F.1-IG.1-Age</td>
+            <td>What is your age?</td>
+            <td>55</td>
+            <td>integer</td>
+            <td>55</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>SE.1-F.1-IG.1-Gender</td>
+            <td>What is your gender?</td>
+            <td>Female</td>
+            <td>text</td>
+            <td>Female</td>
+            <td>CL.1</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>SE.1-F.1-IG.1-Weight</td>
+            <td>What is your weight?</td>
+            <td>78.5</td>
+            <td>float</td>
+            <td>78.5</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>SE.1-F.1-IG.1-Height</td>
+            <td>What is your height?</td>
+            <td>1.65</td>
+            <td>float</td>
+            <td>1.65</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>SE.1-F.1-IG.1-BMI</td>
+            <td>BMI</td>
+            <td>Insufficient calculation! Please check your definition.</td>
+            <td>float</td>
+            <td>Insufficient calculation! Please check your definition.</td>
+            <td>None</td>
+            <td>M.1</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>SE.1-F.1-IG.1-Pregnant</td>
+            <td>Are you currently pregnant?</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.2 Condition can not be calculated</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>SE.1-F.1-IG.1-WeeksPregnant</td>
+            <td>For how long are you pregnant now?</td>
+            <td>Condition can not be calculated !</td>
+            <td>integer</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.5 Condition can not be calculated</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>SE.1-F.1-IG.2-CountryOfBirth</td>
+            <td>What is your country of birth?</td>
+            <td>France</td>
+            <td>text</td>
+            <td>France</td>
+            <td>CL.2</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>SE.1-F.1-IG.2-I.6</td>
+            <td>Please enter your country of birth</td>
+            <td>Condition can not be calculated !</td>
+            <td>text</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.1 Condition can not be calculated</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>SE.1-F.1-IG.2-I.1</td>
+            <td>What is your highest school or university education?</td>
+            <td>Middle school</td>
+            <td>text</td>
+            <td>1</td>
+            <td>CL.4</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>11</td>
+            <td>SE.1-F.1-IG.2-I.16</td>
+            <td>When did you graduate from school?</td>
+            <td>2005-07-15</td>
+            <td>date</td>
+            <td>2005-07-15</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>12</td>
+            <td>SE.1-F.2-IG.3-CardiovascularDiseases</td>
+            <td>Have you had _cardiovascular diseases_ in the past?</td>
+            <td>False</td>
+            <td>boolean</td>
+            <td>0</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>13</td>
+            <td>SE.1-F.2-IG.3-I.8</td>
+            <td>... yes, I had a heart attack or I am having stents.</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.3 Condition can not be calculated</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>14</td>
+            <td>SE.1-F.2-IG.3-I.9</td>
+            <td>... yes, I had a stroke.</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.3 Condition can not be calculated</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>15</td>
+            <td>SE.1-F.2-IG.4-TumorDiseases</td>
+            <td>Have you had a _tumor or cancerous disease_?</td>
+            <td>False</td>
+            <td>boolean</td>
+            <td>0</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>16</td>
+            <td>SE.1-F.2-IG.4-I.10</td>
+            <td>... yes, I had breast cancer.</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.4 Condition can not be calculated</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>17</td>
+            <td>SE.1-F.2-IG.4-I.11</td>
+            <td>... yes, I had skin cancer.</td>
+            <td>Condition can not be calculated !</td>
+            <td>boolean</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.4 Condition can not be calculated</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>18</td>
+            <td>SE.2-F.3-IG.5-SideEffect</td>
+            <td>A side effect occured</td>
+            <td>False</td>
+            <td>boolean</td>
+            <td>0</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>19</td>
+            <td>SE.2-F.3-IG.5-I.12</td>
+            <td>Which side effect occured?</td>
+            <td>Condition can not be calculated !</td>
+            <td>text</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.6 Condition can not be calculated</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>20</td>
+            <td>SE.2-F.3-IG.5-SymptomsChanged</td>
+            <td>The symptom changed</td>
+            <td>False</td>
+            <td>boolean</td>
+            <td>0</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>21</td>
+            <td>SE.2-F.3-IG.5-I.5</td>
+            <td>How did the symptoms change?</td>
+            <td>Condition can not be calculated !</td>
+            <td>text</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>C.7 Condition can not be calculated</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>22</td>
+            <td>SE.2-F.4-WHO.Q-WHO.1</td>
+            <td>I have felt cheerful and in good spirits</td>
+            <td>Most of the time</td>
+            <td>integer</td>
+            <td>4</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>23</td>
+            <td>SE.2-F.4-WHO.Q-WHO.2</td>
+            <td>I have felt calm and relaxed</td>
+            <td>More than half of the time</td>
+            <td>integer</td>
+            <td>3</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>24</td>
+            <td>SE.2-F.4-WHO.Q-WHO.3</td>
+            <td>I have felt active and vigorous</td>
+            <td>Less than half of the time</td>
+            <td>integer</td>
+            <td>2</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>25</td>
+            <td>SE.2-F.4-WHO.Q-WHO.4</td>
+            <td>I woke up feeling fresh and rested</td>
+            <td>More than half of the time</td>
+            <td>integer</td>
+            <td>3</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>26</td>
+            <td>SE.2-F.4-WHO.Q-WHO.5</td>
+            <td>My daily life has been filled with things that interest me</td>
+            <td>Most of the time</td>
+            <td>integer</td>
+            <td>4</td>
+            <td>CL.3</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>27</td>
+            <td>SE.2-F.4-IG.7-I.2</td>
+            <td>Calculated Index (0 – 100)</td>
+            <td>Insufficient calculation! Please check your definition.</td>
+            <td>integer</td>
+            <td>Insufficient calculation! Please check your definition.</td>
+            <td>None</td>
+            <td>M.2</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+        <tr>
+            <td>28</td>
+            <td>SE.3-F.5-IG.8-I.17</td>
+            <td>This is an examplary item</td>
+            <td>This is an example element with some text.</td>
+            <td>text</td>
+            <td>This is an example element with some text.</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+            <td>None</td>
+        </tr>
+    </tbody>
+</table><br>
+                
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "report_metadata": {
+    "generated_at": "2025-10-23T18:35:30.306847",
+    "project_path": "E:\\Git-Repos\\ODM-AutoAssess\\data\\guest_ca6a1562-dc6e-4b18-96f4-3273b8969e6c\\project_1_default",
+    "total_conversation_entries": 2,
+    "execution_duration_seconds": 0.001548
+  },
+  "project_metadata": {
+    "item_defs_count": 28,
+    "code_lists_count": 4
+  },
+  "conversation_log": [
+    {
+      "timestamp": "2025-10-23T18:35:30.306218",
+      "type": "context_preparation",
+      "title": "AI Context Preparation",
+      "data": {
+        "num_items": 28,
+        "data_types": [
+          "date",
+          "boolean",
+          "text",
+          "integer",
+          "float"
+        ],
+        "medical_domain": true,
+        "code_lists_count": 4
+      }
+    },
+    {
+      "timestamp": "2025-10-23T18:35:30.306657",
+      "type": "error",
+      "title": "Import Error",
+      "data": {
+        "error": "Google Generative AI not available"
+      }
+    }
+  ]
+}

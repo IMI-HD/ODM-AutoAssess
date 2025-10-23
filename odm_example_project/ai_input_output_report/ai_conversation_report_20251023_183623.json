@@ -1,0 +1,87 @@
+{
+  "report_metadata": {
+    "generated_at": "2025-10-23T18:36:28.501236",
+    "project_path": "E:\\Git-Repos\\ODM-AutoAssess\\data\\guest_ca6a1562-dc6e-4b18-96f4-3273b8969e6c\\project_1_default",
+    "total_conversation_entries": 7,
+    "execution_duration_seconds": 5.46619
+  },
+  "project_metadata": {
+    "item_defs_count": 28,
+    "code_lists_count": 4
+  },
+  "conversation_log": [
+    {
+      "timestamp": "2025-10-23T18:36:23.035842",
+      "type": "context_preparation",
+      "title": "AI Context Preparation",
+      "data": {
+        "num_items": 28,
+        "data_types": [
+          "float",
+          "boolean",
+          "integer",
+          "date",
+          "text"
+        ],
+        "medical_domain": true,
+        "code_lists_count": 4
+      }
+    },
+    {
+      "timestamp": "2025-10-23T18:36:23.036406",
+      "type": "model_initialization",
+      "title": "Model Initialization: gemma-3-12b-it",
+      "data": {
+        "model_name": "gemma-3-12b-it",
+        "status": "success"
+      }
+    },
+    {
+      "timestamp": "2025-10-23T18:36:23.036505",
+      "type": "prompt_creation",
+      "title": "AI Prompt Created",
+      "data": {
+        "prompt_length": 4698,
+        "num_cases_requested": 3,
+        "context_items": 28
+      }
+    },
+    {
+      "timestamp": "2025-10-23T18:36:23.036559",
+      "type": "llm_input",
+      "title": "Prompt Sent to LLM",
+      "data": {
+        "prompt": "\nGenerate 3 realistic test cases for a data collection form as a JSON array.\n\nThis appears to be a medical/clinical data collection form. Please generate realistic clinical values that would be appropriate for patient care scenarios.\n\n\nThe form contains the following items:\n- Age: 'What is your age?' (DataType: integer) - Range constraints: Hard: 18, Hard: 120\n- Gender: 'What is your gender?' (DataType: text) - Available answers: 'Female' (coded as 'Female'), 'Male' (coded as 'Male'), 'Other' (coded as 'Other')\n- Weight: 'What is your weight?' (DataType: float)\n- Height: 'What is your height?' (DataType: float)\n- BMI: 'BMI' (DataType: float)\n- Pregnant: 'Are you currently pregnant?' (DataType: boolean)\n- WeeksPregnant: 'For how long are you pregnant now?' (DataType: integer) - Range constraints: Hard: 1, Hard: 40\n- CountryOfBirth: 'What is your country of birth?' (DataType: text) - Available answers: 'France' (coded as 'France'), 'Germany' (coded as 'Germany'), 'Greece' (coded as 'Greece'), 'Italy' (coded as 'Italy'), 'Portugal' (coded as 'Portugal'), 'Russia' (coded as 'Russia'), 'Sweden' (coded as 'Sweden'), 'Spain' (coded as 'Spain'), 'Turkey' (coded as 'Turkey'), 'Other' (coded as 'Other')\n- I.6: 'Please enter your country of birth' (DataType: text)\n- I.1: 'What is your highest school or university education?' (DataType: text) - Available answers: 'Middle school' (coded as '1'), 'High school' (coded as '2'), 'University (Bachelor)' (coded as '3'), 'University (Master)' (coded as '4'), 'Ph.D.' (coded as '5')\n- I.16: 'When did you graduate from school?' (DataType: date)\n- CardiovascularDiseases: 'Have you had _cardiovascular diseases_ in the past?' (DataType: boolean)\n- I.8: '... yes, I had a heart attack or I am having stents.' (DataType: boolean)\n- I.9: '... yes, I had a stroke.' (DataType: boolean)\n- TumorDiseases: 'Have you had a _tumor or cancerous disease_?' (DataType: boolean)\n- I.10: '... yes, I had breast cancer.' (DataType: boolean)\n- I.11: '... yes, I had skin cancer.' (DataType: boolean)\n- SideEffect: 'A side effect occured' (DataType: boolean)\n- I.12: 'Which side effect occured?' (DataType: text)\n- SymptomsChanged: 'The symptom changed' (DataType: boolean)\n- I.5: 'How did the symptoms change?' (DataType: text)\n- WHO.1: 'I have felt cheerful and in good spirits' (DataType: integer) - Available answers: 'All of the time' (coded as '5'), 'Most of the time' (coded as '4'), 'More than half of the time' (coded as '3'), 'Less than half of the time' (coded as '2'), 'Some of the time' (coded as '1'), 'At no time' (coded as '0')\n- WHO.2: 'I have felt calm and relaxed' (DataType: integer) - Available answers: 'All of the time' (coded as '5'), 'Most of the time' (coded as '4'), 'More than half of the time' (coded as '3'), 'Less than half of the time' (coded as '2'), 'Some of the time' (coded as '1'), 'At no time' (coded as '0')\n- WHO.3: 'I have felt active and vigorous' (DataType: integer) - Available answers: 'All of the time' (coded as '5'), 'Most of the time' (coded as '4'), 'More than half of the time' (coded as '3'), 'Less than half of the time' (coded as '2'), 'Some of the time' (coded as '1'), 'At no time' (coded as '0')\n- WHO.4: 'I woke up feeling fresh and rested' (DataType: integer) - Available answers: 'All of the time' (coded as '5'), 'Most of the time' (coded as '4'), 'More than half of the time' (coded as '3'), 'Less than half of the time' (coded as '2'), 'Some of the time' (coded as '1'), 'At no time' (coded as '0')\n- WHO.5: 'My daily life has been filled with things that interest me' (DataType: integer) - Available answers: 'All of the time' (coded as '5'), 'Most of the time' (coded as '4'), 'More than half of the time' (coded as '3'), 'Less than half of the time' (coded as '2'), 'Some of the time' (coded as '1'), 'At no time' (coded as '0')\n- I.2: 'Calculated Index (0 – 100)' (DataType: integer)\n- I.17: 'This is an examplary item' (DataType: text)\n\nRequirements:\n1. Generate exactly 3 test case(s) as a JSON array\n2. Each test case should be an object with keys matching the item OIDs\n3. For items with available answers, use only the provided coded values\n4. For numeric fields, use realistic values within any specified ranges\n5. For text fields, provide meaningful and realistic text (avoid random characters)\n6. For date fields, use ISO format (YYYY-MM-DD) with realistic dates\n7. For boolean fields, use true/false values\n8. Make the test data realistic and internally consistent\n9. If this is medical data, ensure clinical plausibility\n\nExample structure:\n[\n  {\n    \"ITEM_OID_1\": \"coded_value_or_realistic_value\",\n    \"ITEM_OID_2\": \"another_value\",\n    ...\n  },\n  ...\n]\n\nGenerate the JSON array now:\n"
+      }
+    },
+    {
+      "timestamp": "2025-10-23T18:36:28.500668",
+      "type": "llm_output",
+      "title": "Raw LLM Response",
+      "data": {
+        "response_length": 1939,
+        "response_preview": "```json\n[\n  {\n    \"Age\": 65,\n    \"Gender\": \"Male\",\n    \"Weight\": 82.5,\n    \"Height\": 1.78,\n    \"BMI\": 26.2,\n    \"Pregnant\": false,\n    \"WeeksPregnant\": null,\n    \"CountryOfBirth\": \"Germany\",\n    \"I.6\": \"Germany\",\n    \"I.1\": \"University (Bachelor)\",\n    \"I.16\": \"2005-06-15\",\n    \"CardiovascularDiseases\": true,\n    \"I.8\": true,\n    \"I.9\": false,\n    \"TumorDiseases\": false,\n    \"I.10\": false,\n    \"I.11\": false,\n    \"SideEffect\": false,\n    \"I.12\": null,\n    \"SymptomsChanged\": false,\n    \"I.5\": null..."
+      }
+    },
+    {
+      "timestamp": "2025-10-23T18:36:28.500876",
+      "type": "json_parsing",
+      "title": "JSON Extracted from Response",
+      "data": {
+        "extraction_success": true,
+        "json_block_length": 1927,
+        "parsed_cases_count": 3
+      }
+    },
+    {
+      "timestamp": "2025-10-23T18:36:28.501049",
+      "type": "validation",
+      "title": "Response Validation Complete",
+      "data": {
+        "original_cases": 3,
+        "validated_cases": 3,
+        "validation_success": true
+      }
+    }
+  ]
+}
